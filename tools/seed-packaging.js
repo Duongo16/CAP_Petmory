@@ -11,7 +11,7 @@ const PACKAGING = [
   { kind: 'BOX', code: 'BOX-KRAFT', displayName: 'Hộp giấy kraft', priceDelta: '0', sortOrder: 1,
     description: 'Hộp giấy kraft có lót xốp, đi kèm mọi đơn.' },
   { kind: 'BOX', code: 'BOX-GIFT', displayName: 'Hộp quà nam châm', priceDelta: '59000', sortOrder: 2,
-    description: 'Hộp cứng nắp nam châm, kèm thiệp viết tay.' },
+    description: 'Hộp cứng nắp nam châm, kèm Story Card.' },
   { kind: 'BOX', code: 'BOX-WOOD', displayName: 'Hộp gỗ khắc tên', priceDelta: '149000', sortOrder: 3,
     description: 'Hộp gỗ thông, khắc tên bé trên nắp.' },
   { kind: 'FRAME', code: 'FRAME-ACRYLIC', displayName: 'Lồng mica trong', priceDelta: '129000', sortOrder: 1,

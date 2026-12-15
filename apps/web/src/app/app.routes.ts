@@ -85,6 +85,12 @@ export const routes: Routes = [
         path: 'ar/o/:code',
         loadComponent: () => import('./features/ar/ar-pet-page').then((m) => m.ArPetPage),
       },
+      // Chinh sach doi tra, bao mat, van chuyen: chan trang moi trang dan toi day.
+      { path: 'policies', pathMatch: 'full', redirectTo: 'policies/returns' },
+      {
+        path: 'policies/:topic',
+        loadComponent: () => import('./features/policies/policy-page').then((m) => m.PolicyPage),
+      },
     ],
   },
   /*
@@ -115,6 +121,11 @@ export const routes: Routes = [
   {
     path: 'ar/o/:code',
     loadComponent: () => import('./features/ar/ar-pet-page').then((m) => m.ArPetPage),
+  },
+  { path: 'policies', pathMatch: 'full', redirectTo: 'policies/returns' },
+  {
+    path: 'policies/:topic',
+    loadComponent: () => import('./features/policies/policy-page').then((m) => m.PolicyPage),
   },
   {
     path: 'shop',

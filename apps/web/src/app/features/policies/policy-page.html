@@ -1,0 +1,39 @@
+@if (!signedIn()) {
+  <pm-guest-header />
+}
+<div class="tw-page flex flex-col gap-6 max-[600px]:px-4">
+  <header class="flex flex-col gap-2">
+    <a class="tw-back self-start" [routerLink]="signedIn() ? '/home' : '/landing'"><pm-icon name="back" [size]="14" /> {{ 'AUTH.BACK_HOME' | translate }}</a>
+    <span class="tw-eyebrow">{{ 'POLICY.EYEBROW' | translate }}</span>
+    <h1 class="pm-page-title">{{ 'POLICY.TITLE' | translate }}</h1>
+    <p class="tw-page-sub">{{ 'POLICY.SUB' | translate }}</p>
+  </header>
+
+  <div class="policy">
+    <nav class="policy-nav" [attr.aria-label]="'POLICY.NAV' | translate">
+      @for (policy of policies; track policy.topic) {
+        <a
+          class="policy-tab"
+          [routerLink]="['/policies', policy.topic]"
+          [class.selected]="policy.topic === current().topic"
+          [attr.aria-current]="policy.topic === current().topic ? 'page' : null"
+        >
+          <pm-icon [name]="policy.icon" [size]="18" />
+          {{ policy.nameKey | translate }}
+        </a>
+      }
+    </nav>
+
+    <article class="tw-card policy-body">
+      <h2>{{ current().nameKey | translate }}</h2>
+      <ol>
+        @for (key of current().itemKeys; track key) {
+          <li>{{ key | translate }}</li>
+        }
+      </ol>
+    </article>
+  </div>
+</div>
+@if (!signedIn()) {
+  <pm-site-footer [menu]="guestFooterMenu" />
+}

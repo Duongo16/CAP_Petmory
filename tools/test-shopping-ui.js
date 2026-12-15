@@ -98,7 +98,7 @@ async function run() {
     res.push(check('The sizes are shown', countSize === 3, `${countSize} sizes`));
 
     const material = await page.locator(`${POPUP} .picker dl div`).first().locator('dd').innerText();
-    res.push(check('The material comes from the server', material.includes('tái chế'), material));
+    res.push(check('The material comes from the server', material.includes('Merino'), material));
 
     const priceFirst = await page.locator(`${POPUP} .price strong`).innerText();
     await sizes.nth(2).click();

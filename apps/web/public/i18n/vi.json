@@ -114,7 +114,7 @@
     "REGISTER_LINK": "Đăng ký thành viên mới",
     "HAVE_ACCOUNT": "Đã có tài khoản?",
     "LOGIN_LINK": "Đăng nhập ngay",
-    "SAFE_NOTE": "Bảo mật thông tin và kỷ niệm của bạn đạt chuẩn an toàn 100%",
+    "SAFE_NOTE": "Thông tin và kỷ niệm của bạn chỉ dùng để làm và giao đơn, không chia sẻ cho bên khác",
     "FULL_NAME_PLACEHOLDER": "Nguyễn Văn A",
     "PHONE": "Số điện thoại",
     "PHONE_NOTE": "nhận tin xưởng thợ",
@@ -331,7 +331,7 @@
     "ADD_IN_HOUR": "Thêm vào giỏ hàng",
     "ADDED": "Đã thêm vào giỏ hàng",
     "NONE_YET_PHOTO": "Chưa có ảnh sản phẩm",
-    "HANDMADE_NOTE": "Mỗi sản phẩm đều được làm thủ công bằng vật liệu tái chế, vì một hành tinh sạch hơn.",
+    "HANDMADE_NOTE": "Mỗi sản phẩm đều được làm thủ công từ len Merino, khung gỗ và mặt mica.",
     "DIMENSIONS": "Kích thước",
     "SEARCH_PLACEHOLDER": "Tìm theo tên sản phẩm…",
     "NO_MATCH": "Không có sản phẩm nào khớp từ khóa",
@@ -353,7 +353,7 @@
     "SPEC_PHOTO": "Số ảnh cần",
     "DETAIL_TOGGLE": "Mô tả chi tiết",
     "EYEBROW": "KỶ VẬT THỦ CÔNG TÌNH CẢM",
-    "SUB": "Mỗi tác phẩm là một câu chuyện riêng biệt với nhiều tùy chọn kích cỡ. Nghệ nhân lành nghề chọc từng sợi len cừu cao cấp tỉ mỉ, mô phỏng chân thực màu lông, nét mặt và linh hồn của bé cưng.",
+    "SUB": "Mỗi tác phẩm là một câu chuyện riêng biệt với nhiều tùy chọn kích cỡ. Nghệ nhân chọc từng sợi len Merino tỉ mỉ, mô phỏng chân thực màu lông, nét mặt và thần thái của bé cưng.",
     "COUNTER_REVIEWS": "Lượt đánh giá",
     "COUNTER_SCORE": "Độ hài lòng chủ nuôi",
     "SEARCH": "Tìm theo tên sản phẩm, chất liệu, kích thước...",
@@ -384,16 +384,16 @@
     },
     "CRUMBS": "Đường dẫn",
     "PROMISE": "Làm đúng bản thiết kế bạn đã chọn",
-    "TAG_MATERIAL": "100% Len cừu tự nhiên & Vải tái chế",
+    "TAG_MATERIAL": "Len Merino, khung gỗ, mặt mica",
     "TAG_HANDMADE": "Tạc vẽ thủ công theo ảnh",
-    "STAGE_NOTE": "Tác phẩm nguyên mẫu thực hiện bởi nghệ nhân Petmory",
+    "STAGE_NOTE": "Hình minh họa 3D. Thành phẩm được làm tay theo ảnh của bé",
     "PROMISE_TITLE": "Kỷ vật bất tử hóa tình yêu",
     "PROMISE_TEXT": "Từng sợi len đều được chọc bằng tâm huyết, theo đúng mẫu 3D, mã màu từng vùng và chữ khắc trong bản thiết kế của bạn.",
     "BADGE_MOST_ORDERED": "KỶ VẬT ĐƯỢC ĐẶT NHIỀU NHẤT",
     "CODE": "Mã SP:",
     "REVIEW_COUNT": "{{count}} đánh giá",
-    "FREE_SHIPPING": "Giao hàng toàn quốc, phí giao thu khi nhận",
-    "SHIPPING_NOTE": "Đã bao gồm hộp quà và thiệp viết tay",
+    "FREE_SHIPPING": "Giao hàng toàn quốc, Petmory hỗ trợ một phần phí ship",
+    "SHIPPING_NOTE": "Đã bao gồm hộp quà và Story Card",
     "STEP_SIZE": "Chọn kích cỡ tranh",
     "STEP_BASE": "2. Đế trưng bày & Hộp bảo quản",
     "BASE_FREE_NAME": "Đã gồm khắc tên miễn phí",
@@ -409,9 +409,9 @@
     "NOTE_EYES": "Mắt thủy tinh thủ công",
     "NOTE_EYES_TEXT": "Đôi mắt được tráng bóng mô phỏng chiều sâu thị giác, tái hiện được sự nghịch ngợm hoặc nét hiền lành ấm áp của người bạn bốn chân.",
     "NOTE_COAT": "Tỉ lệ lông phối màu tự nhiên",
-    "NOTE_COAT_TEXT": "Nghệ nhân phối nhiều sắc độ len cừu để tái hiện màu lông và các dấu đặc trưng trên khuôn mặt bé.",
-    "PROCESS_TITLE": "Bốn bước từ tấm ảnh đến kỷ vật",
-    "PROCESS_TEXT": "Bạn chọn mẫu chân dung, phối màu và tải ảnh tham chiếu. Xưởng nhận bản thiết kế cùng ảnh để chọc len, hoàn thiện chân dung rồi đóng khung. Thời gian thủ công tùy kích cỡ.",
+    "NOTE_COAT_TEXT": "Nghệ nhân phối nhiều sắc độ len Merino để tái hiện màu lông và các dấu đặc trưng trên khuôn mặt bé.",
+    "PROCESS_TITLE": "Năm bước từ tấm ảnh đến kỷ vật",
+    "PROCESS_TEXT": "Bạn gửi ảnh, chọn khung và phối màu. Xưởng chọc len theo bản thiết kế, rồi gửi ảnh thành phẩm để bạn duyệt (được sửa miễn phí một lần) trước khi đóng khung và giao. Thời gian thủ công tùy kích cỡ.",
     "CARE_TITLE": "Giữ kỷ vật len bền đẹp",
     "CARE_TEXT": "Đặt nơi khô ráo, tránh ánh nắng chiếu trực tiếp kéo dài vì tia cực tím làm phai màu len. Bụi bám thì dùng cọ mềm hoặc máy sấy chế độ gió mát thổi nhẹ, không giặt nước và không vắt. Nếu sợi len bị xù, dùng kéo nhỏ tỉa sát chứ đừng kéo sợi ra.",
     "START_DESIGN": "Bắt đầu tùy biến"
@@ -613,7 +613,7 @@
       "STAND": "Chi tiết bức tranh",
       "DETAILS": "Chi tiết bức tranh",
       "PHOTOS": "Ảnh của bé",
-      "SHOWCASE": "Thành phẩm thực tế"
+      "SHOWCASE": "Ảnh tham khảo thành phẩm"
     },
     "SUGGEST_LINK": "Chưa biết chọn? Gửi ảnh để mình gợi ý",
     "TAG_PLACEHOLDER": "Tên bé",
@@ -715,15 +715,15 @@
       "FIX": "Sửa ngay"
     },
     "SHOWCASE": {
-      "DISCLAIMER": "Đây là ảnh minh hoạ thành phẩm thực tế",
+      "DISCLAIMER": "Ảnh tham khảo minh họa kiểu thành phẩm, không phải sản phẩm của Petmory",
       "SHAPE_LABEL": "Kiểu cắt ảnh",
       "SHAPE_SQUARE": "Cắt vuông",
       "SHAPE_ROUND": "Cắt tròn",
       "SHAPE_RECT": "Chữ nhật",
       "EYEBROW": "HOÀN THÀNH TÁC PHẨM",
-      "TITLE": "Chiêm ngưỡng thành phẩm thực tế",
+      "TITLE": "Tham khảo kiểu thành phẩm",
       "SUB": "Mỗi tác phẩm len chọc là một kỷ vật độc bản, được nghệ nhân chọc kim thủ công tỉ mỉ từng sợi len để tái hiện ánh mắt và thần thái của bé.",
-      "GALLERY_TITLE": "Bộ sưu tập mẫu thực tế",
+      "GALLERY_TITLE": "Bộ sưu tập ảnh tham khảo",
       "GALLERY_HINT": "Bấm vào ảnh mẫu để xem sản phẩm hoàn thiện trong không gian 3D",
       "FLIP_FRONT": "Xem mặt trước",
       "FLIP_BACK": "Xem mặt sau",
@@ -732,8 +732,8 @@
       "RESET_VIEW": "Chính diện",
       "DRAG_HINT": "Kéo chuột để xoay 360° ngắm mọi góc độ",
       "CRAFT_TITLE": "Đặc trưng chế tác thủ công",
-      "CRAFT_WOOL_TITLE": "100% Len cừu tự nhiên",
-      "CRAFT_WOOL_DESC": "Sợi len cừu tự nhiên cao cấp, màu sắc ấm áp, bền đẹp theo năm tháng.",
+      "CRAFT_WOOL_TITLE": "Len Merino",
+      "CRAFT_WOOL_DESC": "Sợi len Merino mềm, lên màu ấm và giữ dáng tốt.",
       "CRAFT_NEEDLE_TITLE": "Chọc kim 3D đa tầng",
       "CRAFT_NEEDLE_DESC": "Từng chi tiết mắt, mũi, đốm lông được điêu khắc thủ công sống động.",
       "CRAFT_HOOP_TITLE": "Khung gỗ mộc tự nhiên",
@@ -744,7 +744,7 @@
       "COMPLETED_BADGE": "Tác phẩm của bé đã hoàn thiện!",
       "BACK_STAMP": "PETMORY ARTISAN • HANDMADE WITH LOVE",
       "BACK_LABEL": "KỶ VẬT THỦ CÔNG",
-      "ORIGINAL_PHOTO": "Ảnh chụp thực tế tại xưởng",
+      "ORIGINAL_PHOTO": "Ảnh tham khảo",
       "BORN_TITLE": "Tác phẩm của bé đã ra đời",
       "STEP_FELT": "Chọc len",
       "STEP_FRAME": "Đóng khung",
@@ -818,10 +818,10 @@
     }
   },
   "HOME": {
-    "BADGE": "THỦ CÔNG • VẬT LIỆU TÁI CHẾ • 100% CÁ NHÂN HÓA",
+    "BADGE": "THỦ CÔNG • LEN MERINO • LÀM THEO ẢNH CỦA BÉ",
     "TITLE_LEAD": "Giữ lại hình bóng của bé, bằng một món đồ",
     "TITLE_ACCENT": "bạn chạm được",
-    "DESCRIPTION": "Từ những bức ảnh yêu thương, nghệ nhân Petmory tỉ mỉ trao gửi xúc cảm qua từng thớ sợi len cừu tự nhiên, tái hiện nguyên vẹn ánh mắt hồn nhiên và ký ức vĩnh cửu.",
+    "DESCRIPTION": "Từ những bức ảnh yêu thương, nghệ nhân Petmory tỉ mỉ trao gửi xúc cảm qua từng sợi len Merino, tái hiện ánh mắt hồn nhiên và ký ức của bé.",
     "CREATE_PET": "Xem tranh len",
     "EXPLORE": "Khám phá bộ sưu tập",
     "STAT_MADE": "Hơn 4.200 bé đã được khắc họa",
@@ -831,7 +831,7 @@
       "BY": "Nghệ nhân Mai Lan • 16 giờ chế tác độc bản",
       "UNIQUE": "Bản duy nhất độc bản",
       "WARRANTY": "Bảo hành theo chính sách của Petmory",
-      "MATERIAL": "Len cừu tự nhiên 100%",
+      "MATERIAL": "Len Merino, khung gỗ, mặt mica",
       "PET": "Bé Mochi (Corgi)"
     },
     "POINT": {
@@ -844,8 +844,8 @@
         "OVERLAY": "Tùy chọn tư thế ngồi, màu mắt pha lê, chuông cổ hoặc khắc tên riêng của bé."
       },
       "HANDMADE": {
-        "NAME": "Len thủ công 100%",
-        "OVERLAY": "Chế tác hoàn toàn thủ công từ len cừu tự nhiên và sợi dệt tái chế bền đẹp."
+        "NAME": "Len chọc thủ công",
+        "OVERLAY": "Chọc tay từ len Merino, đặt trong khung gỗ có mặt mica."
       },
       "DELIVERY": {
         "NAME": "Giao hàng & Đồng kiểm",
@@ -870,7 +870,7 @@
       "SPIN_SUB": "Mô phỏng chân thực"
     },
     "PROCESS_EYEBROW": "TỪ TẤM ẢNH ĐẾN KỶ VẬT",
-    "PROCESS": "Quy trình 4 bước nâng niu từng chi tiết",
+    "PROCESS": "Quy trình 5 bước nâng niu từng chi tiết",
     "PROCESS_SUB": "Minh bạch trong từng khâu chế tác, luôn để bạn cùng đồng hành và chuẩn y từng đường kim len.",
     "STEP": {
       "1": {
@@ -886,8 +886,12 @@
         "OVERLAY": "Hàng ngàn mũi kim chọc len tỉ mỉ định hình nét mặt, rồi kiểm tra chất lượng theo phiếu trước khi đóng gói."
       },
       "4": {
-        "NAME": "Đóng hộp & Trao gửi",
-        "OVERLAY": "Ướp hương thơm dịu nhẹ, đóng hộp quà gỗ kèm thư tay cảm ơn trao gửi đến tận tay ba mẹ."
+        "NAME": "Duyệt ảnh thành phẩm",
+        "OVERLAY": "Xưởng gửi ảnh thành phẩm để bạn duyệt trước khi đóng khung, được sửa miễn phí một lần."
+      },
+      "5": {
+        "NAME": "Đóng khung & Trao gửi",
+        "OVERLAY": "Bạn duyệt xong, xưởng đóng khung, đóng hộp kèm Story Card và gửi đến tận tay ba mẹ."
       }
     },
     "STORY_EYEBROW": "GÓC YÊU THƯƠNG",
@@ -914,7 +918,7 @@
     "NEWSLETTER_PLACEHOLDER": "Nhập email của bạn...",
     "NEWSLETTER_SUBMIT": "Đăng ký",
     "NEWSLETTER_DONE": "Cảm ơn bạn. Chúng tôi sẽ gửi thư tới hộp thư này.",
-    "LABEL": "THỦ CÔNG • VẬT LIỆU TÁI CHẾ",
+    "LABEL": "THỦ CÔNG • LEN MERINO",
     "TITLE": "Giữ lại hình bóng của bé, bằng một món đồ bạn chạm được"
   },
   "CART": {
@@ -923,7 +927,7 @@
     "KEEP_BROWSING": "Tiếp tục chọn kỷ vật",
     "CRUMB_HERE": "Giỏ hàng lưu niệm",
     "CHIP_COUNT": "{{count}} kỷ vật may đo",
-    "CHIP_HANDMADE": "100% thủ công từ len cừu",
+    "CHIP_HANDMADE": "Thủ công từ len Merino",
     "CHIP_PREVIEW": "Làm đúng bản thiết kế 3D bạn chọn",
     "EMPTY": "Giỏ hàng của bạn đang trống.",
     "VIEW_PRODUCTS": "Xem sản phẩm",
@@ -947,7 +951,7 @@
     "UNIT_PRICE": "Đơn giá:",
     "ARTISAN_TITLE": "Đồng hành cùng nghệ nhân xưởng may đo",
     "ARTISAN_TEXT": "Mỗi tác phẩm là độc bản làm tay 100%. Sau khi thanh toán, xưởng làm theo đúng bản thiết kế 3D, mã màu và chữ khắc bạn đã chọn. Bạn theo dõi tiến độ trong mục Đơn hàng.",
-    "CRAFT_TITLE": "4 bước tái hiện kỷ vật của bé",
+    "CRAFT_TITLE": "5 bước tái hiện kỷ vật của bé",
     "CRAFT_LEAD": "Thời gian chế tác: {{count}} ngày",
     "CRAFT": {
       "STEP_1": "BƯỚC 1",
@@ -960,8 +964,11 @@
       "NAME_3": "Hoàn thiện chi tiết",
       "NOTE_3": "Tỉ mỉ mắt mũi theo bản thiết kế",
       "STEP_4": "BƯỚC 4",
-      "NAME_4": "Đóng hộp lưu niệm",
-      "NOTE_4": "Đóng khung tranh và trao tận tay"
+      "NAME_4": "Duyệt ảnh thành phẩm",
+      "NOTE_4": "Bạn xem ảnh và được sửa miễn phí một lần",
+      "STEP_5": "BƯỚC 5",
+      "NAME_5": "Đóng khung và giao",
+      "NOTE_5": "Đóng khung tranh và trao tận tay"
     },
     "ADD_ACCESSORY": "Chọn thêm phụ kiện kỷ niệm",
     "PRIVACY_NOTE": "Bảo mật tuyệt đối thông tin và hình ảnh của bé",
@@ -972,9 +979,9 @@
     "LEAD_TIME": "Thời gian hoàn thiện",
     "LEAD_VALUE": "{{count}} ngày thủ công",
     "SUBTOTAL": "Tạm tính",
-    "SHIPPING_FEE_NOTE": "Phí vận chuyển do đơn vị giao hàng thu trực tiếp khi giao, không nằm trong số tiền này.",
+    "SHIPPING_FEE_NOTE": "Petmory hỗ trợ một phần phí ship. Phần còn lại do đơn vị giao hàng thu khi giao, không nằm trong số tiền này.",
     "SHIPPING": "Phí vận chuyển",
-    "SHIPPING_COVERED": "Đơn vị giao hàng thu khi nhận",
+    "SHIPPING_COVERED": "Hỗ trợ một phần, còn lại thu khi nhận",
     "FREE": "THU KHI NHẬN",
     "VOUCHER": "Mã ưu đãi tri ân",
     "VOUCHER_HINT": "Nhập mã ưu đãi…",
@@ -985,7 +992,7 @@
     "CHECKOUT": "Tiến hành đặt hàng",
     "PROMISE_CHECK": "Kiểm tra hàng trước khi nhận",
     "PROMISE_WARRANTY": "Bảo hành theo chính sách của Petmory",
-    "PROMISE_GIFT": "Tặng kèm hộp quà gỗ và thiệp viết tay tri ân",
+    "PROMISE_GIFT": "Tặng kèm Story Card kể chuyện của bé",
     "ADVICE_TITLE": "Cần tư vấn chọn mẫu?",
     "ADVICE_SUB": "Nghệ nhân sẵn sàng lắng nghe bạn",
     "ADVICE_GO": "Hỏi cộng đồng",
@@ -994,7 +1001,7 @@
     "ALSO_SUB": "Những món đồng hành cùng khung tranh len chọc",
     "ALSO_ADD": "Xem mẫu",
     "SUGGEST": {
-      "BADGE_PROTECT": "Bảo vệ 100%",
+      "BADGE_PROTECT": "Chống bụi",
       "BADGE_SACRED": "Kỷ vật thiêng liêng",
       "BADGE_DESK": "Bàn làm việc"
     },
@@ -1009,7 +1016,7 @@
   "CHECKOUT": {
     "TITLE": "Thông tin nhận hàng",
     "OF_THREE": "BƯỚC 1 TRONG 3",
-    "SAFE": "Bảo mật 100%",
+    "SAFE": "Bảo mật thông tin",
     "STEP_DELIVERY": "Thông tin giao nhận",
     "STEP_PAYMENT": "Thanh toán QR",
     "STEP_DONE": "Hoàn tất đơn",
@@ -1027,9 +1034,9 @@
     "CONFIRM": "Xác nhận và thanh toán",
     "ORDER_OF_VERSION": "Tóm tắt đơn hàng",
     "COUNT_ITEM": "{{count}} vật phẩm",
-    "ITEM_NOTE": "Len tái chế thủ công 100%",
+    "ITEM_NOTE": "Len Merino chọc thủ công",
     "SHIPPING": "Phí vận chuyển",
-    "SHIPPING_ON_DELIVERY": "Thu trực tiếp khi nhận hàng",
+    "SHIPPING_ON_DELIVERY": "Hỗ trợ một phần, còn lại thu khi nhận",
     "SHIPPING_SELF": "Tự thanh toán",
     "TOTAL": "Tổng tiền",
     "PLEDGE_WARRANTY": "Bảo hành theo chính sách của Petmory",
@@ -2161,13 +2168,17 @@
     "FOLLOW": "Kết nối với chúng tôi",
     "EXPLORE": "Khám phá",
     "SUPPORT": "Hỗ trợ",
-    "RIGHTS": "Lưu giữ ký ức thú cưng bằng sợi len tái chế."
+    "RIGHTS": "Lưu giữ ký ức thú cưng bằng len Merino chọc tay.",
+    "SELLER": "Người bán",
+    "SELLER_NAME": "PETMORY",
+    "ADDRESS": "Địa chỉ",
+    "ADDRESS_VALUE": "Phường Hà Đông, Hà Nội",
+    "POLICIES": "Chính sách"
   },
   "SOCIAL": {
     "FACEBOOK": "Facebook",
-    "TIKTOK": "TikTok",
-    "ZALO": "Zalo",
-    "OPEN": "Mở {{name}} trong tab mới"
+    "OPEN": "Mở {{name}} trong tab mới",
+    "INSTAGRAM": "Instagram"
   },
   "COMMUNITY": {
     "TITLE": "Cộng đồng PETMORY",
@@ -2510,7 +2521,7 @@
       "WALL_TITLE": "Mỗi khung là một gương mặt quen",
       "WALL_SUB": "Rê chuột vào từng khung, các bé sẽ đung đưa chào bạn.",
       "HOW_EYEBROW": "Cách tụi mình làm",
-      "HOW_TITLE": "Từ một tấm ảnh đến bức tranh len",
+      "HOW_TITLE": "Từ một tấm ảnh đến bức tranh len, qua 5 bước",
       "STEP": {
         "1": {
           "NAME": "Gửi ảnh của bé",
@@ -2525,8 +2536,12 @@
           "TEXT": "Hàng nghìn mũi kim nhỏ ép len thành khối, dựng từng lớp lông cho đến khi bé hiện ra thật nhất."
         },
         "4": {
-          "NAME": "Treo lên và giữ mãi",
-          "TEXT": "Tranh được đóng khung, gói cẩn thận và gửi tới tận nhà, sẵn sàng treo tường hay đặt bàn."
+          "NAME": "Duyệt ảnh thành phẩm",
+          "TEXT": "Trước khi đóng khung, xưởng gửi ảnh tranh đã hoàn thiện để bạn xem. Chỗ nào chưa ưng, bạn góp ý và được sửa miễn phí một lần."
+        },
+        "5": {
+          "NAME": "Đóng khung và giao",
+          "TEXT": "Bạn duyệt xong, tranh mới được đóng khung, gói cẩn thận và gửi tới tận nhà, sẵn sàng treo tường hay đặt bàn."
         }
       },
       "STYLES_EYEBROW": "Chọn dáng khung",
@@ -2558,7 +2573,8 @@
         "STAND": "Tranh len mèo tai cụp đóng khung đặt trên kệ gỗ",
         "SHEPHERD": "Chó becgie bằng len chọc nhô ra khỏi khung gỗ khắc tên"
       },
-      "CREDIT": "Ảnh minh họa: tác phẩm của @thevo.sculptor, Kim Karanikolaou và các nghệ nhân len chọc khác."
+      "CREDIT": "Ảnh tham khảo: tác phẩm của @thevo.sculptor, Kim Karanikolaou và các nghệ nhân len chọc khác, không phải sản phẩm của Petmory.",
+      "REF_TAG": "Ảnh tham khảo"
     },
     "FX": {
       "DIARY_DATE": "CHỦ NHẬT · 12.05",
@@ -2743,5 +2759,40 @@
     "PASSWORD_WRONG": "Mật khẩu hiện tại không đúng, hoặc mật khẩu mới trùng mật khẩu cũ.",
     "PASSWORD_MISMATCH": "Hai lần nhập mật khẩu mới không giống nhau.",
     "PASSWORD_INVALID": "Hãy nhập đủ các ô; mật khẩu mới cần ít nhất 8 ký tự."
+  },
+  "POLICY": {
+    "EYEBROW": "Chính sách cửa hàng",
+    "TITLE": "Chính sách của Petmory",
+    "SUB": "Đổi trả, bảo mật và vận chuyển cho tranh len làm theo ảnh và hàng có sẵn. Cần hỏi thêm, bạn nhắn cho Petmory qua Facebook hoặc Instagram.",
+    "NAV": "Các chính sách",
+    "RETURNS": {
+      "NAME": "Đổi trả",
+      "ITEMS": {
+        "1": "Tranh len làm theo ảnh là hàng độc bản. Trước khi đóng khung, Petmory gửi ảnh thành phẩm để bạn duyệt và sửa miễn phí một lần nếu chưa ưng.",
+        "2": "Sau khi bạn duyệt và tranh đã đóng khung, Petmory không nhận đổi trả vì lý do thay đổi ý thích.",
+        "3": "Hàng bị vỡ, hỏng khi vận chuyển hoặc khác bản bạn đã duyệt: báo cho Petmory trong 48 giờ kể từ khi nhận, kèm ảnh hoặc video mở hộp. Petmory sửa, làm lại hoặc hoàn tiền tùy mức hư hỏng.",
+        "4": "Hàng có sẵn: đổi hoặc hoàn tiền nếu lỗi do xưởng, báo trong 48 giờ kể từ khi nhận và sản phẩm chưa qua sử dụng.",
+        "5": "Đơn chưa thanh toán bạn tự hủy được trong mục Đơn hàng. Đơn đã thanh toán nhưng xưởng chưa bắt đầu làm thì nhắn Petmory để được hoàn tiền."
+      }
+    },
+    "PRIVACY": {
+      "NAME": "Bảo mật",
+      "ITEMS": {
+        "1": "Petmory lưu họ tên, số điện thoại, email, địa chỉ nhận hàng và ảnh thú cưng bạn gửi, chỉ để làm và giao đơn, chăm sóc khách hàng và lưu nhật ký của bé.",
+        "2": "Ảnh của bé và ảnh thành phẩm không được dùng để quảng cáo nếu bạn chưa đồng ý.",
+        "3": "Petmory không bán hay cho bên khác dùng thông tin của bạn. Đơn vị giao hàng chỉ nhận họ tên, số điện thoại và địa chỉ để giao hàng.",
+        "4": "Thanh toán bằng chuyển khoản ngân hàng qua mã QR; Petmory không lưu thông tin thẻ hay tài khoản ngân hàng của bạn.",
+        "5": "Bạn có thể sửa thông tin trong trang tài khoản, hoặc nhắn Petmory để xóa tài khoản và dữ liệu."
+      }
+    },
+    "SHIPPING": {
+      "NAME": "Vận chuyển",
+      "ITEMS": {
+        "1": "Petmory giao hàng toàn quốc qua đơn vị giao hàng, hiện chưa giao quốc tế.",
+        "2": "Thời gian nhận hàng gồm thời gian làm tay (ghi theo từng kích cỡ trên trang sản phẩm) và khoảng thời gian giao sau khi bạn duyệt ảnh thành phẩm.",
+        "3": "Petmory hỗ trợ một phần phí ship. Phần còn lại do đơn vị giao hàng thu khi giao, không nằm trong số tiền thanh toán trên web.",
+        "4": "Tranh được bọc chống sốc và đóng hộp kèm Story Card. Bạn được kiểm tra hàng trước khi nhận."
+      }
+    }
   }
 }

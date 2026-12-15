@@ -49,6 +49,7 @@
             <img [src]="'/img/landing/felt/' + one.file + '.webp'" [attr.width]="one.width" [attr.height]="one.height" alt="" fetchpriority="high" />
           </div>
         }
+        <span class="lp-ref-tag lp-ref-tag-cover" aria-hidden="true">{{ 'LANDING.FELT.REF_TAG' | translate }}</span>
       </div>
     </div>
   </section>
@@ -79,6 +80,7 @@
           <span class="lp-frame-nail" aria-hidden="true"></span>
           <span class="lp-frame-swing">
             <img [src]="'/img/landing/felt/' + one.file + '.webp'" [attr.width]="one.width" [attr.height]="one.height" [alt]="one.altKey | translate" loading="lazy" decoding="async" />
+            <span class="lp-ref-tag">{{ 'LANDING.FELT.REF_TAG' | translate }}</span>
           </span>
           <figcaption class="lp-frame-tag">{{ one.styleKey | translate }}</figcaption>
         </figure>
@@ -86,7 +88,7 @@
     </div>
   </section>
 
-  <!-- Quy trinh: soi len tu ve dan theo luc cuon, noi bon buoc. -->
+  <!-- Quy trinh: soi len tu ve dan theo luc cuon, noi nam buoc. -->
   <section class="lp-band lp-process-band" id="how">
     <div class="lp-section">
       <header class="lp-head">
@@ -102,6 +104,7 @@
             <div class="lp-process-photo">
               <img [src]="'/img/landing/felt/' + step.file + '.webp'" [attr.width]="step.width" [attr.height]="step.height" [alt]="step.altKey | translate" loading="lazy" decoding="async" />
               <span class="lp-process-num" aria-hidden="true">{{ step.number }}</span>
+              <span class="lp-ref-tag">{{ 'LANDING.FELT.REF_TAG' | translate }}</span>
             </div>
             <div class="lp-process-text">
               <h3>{{ step.nameKey | translate }}</h3>
@@ -125,6 +128,7 @@
         <article class="lp-style" pmReveal [pmRevealDelay]="i * 90" pmTilt>
           <div class="lp-style-photo">
             <img [src]="'/img/landing/felt/' + one.file + '.webp'" [attr.width]="one.width" [attr.height]="one.height" [alt]="one.altKey | translate" loading="lazy" decoding="async" />
+            <span class="lp-ref-tag">{{ 'LANDING.FELT.REF_TAG' | translate }}</span>
           </div>
           <h3>{{ one.nameKey | translate }}</h3>
           <p>{{ one.textKey | translate }}</p>
@@ -307,6 +311,7 @@
           <a routerLink="/register">{{ 'AUTH.SIGN_UP' | translate }}</a>
         </nav>
       </div>
+      <pm-store-info class="lp-footer-store" [social]="true" />
       <span class="lp-footer-copy">{{ 'LANDING.FOOTER_COPY' | translate }}</span>
       <span class="lp-footer-credit">{{ 'LANDING.FELT.CREDIT' | translate }}</span>
     </div>

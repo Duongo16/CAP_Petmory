@@ -83,6 +83,7 @@ export class HomePage implements OnInit {
     { number: '02', tone: 'amber', nameKey: 'HOME.STEP.2.NAME', textKey: 'HOME.STEP.2.OVERLAY' },
     { number: '03', tone: 'green', nameKey: 'HOME.STEP.3.NAME', textKey: 'HOME.STEP.3.OVERLAY' },
     { number: '04', tone: 'soft', nameKey: 'HOME.STEP.4.NAME', textKey: 'HOME.STEP.4.OVERLAY' },
+    { number: '05', tone: 'purple', nameKey: 'HOME.STEP.5.NAME', textKey: 'HOME.STEP.5.OVERLAY' },
   ];
 
   readonly stories: Story[] = [

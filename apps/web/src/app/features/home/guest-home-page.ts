@@ -54,6 +54,7 @@ import { BounceText } from '../../shared/fx/bounce-text';
 import { RevealDirective } from '../../shared/fx/reveal.directive';
 import { TiltDirective } from '../../shared/fx/tilt.directive';
 import { Brand } from '../../shared/brand/brand';
+import { StoreInfo } from '../../shared/store-info/store-info';
 
 import { LanguageToggle } from '../../shared/language-toggle/language-toggle';
 import { ThemeToggle } from '../../shared/theme-toggle/theme-toggle';
@@ -61,7 +62,7 @@ import { ThemeToggle } from '../../shared/theme-toggle/theme-toggle';
 @Component({
   selector: 'pm-guest-home-page',
   standalone: true,
-  imports: [Brand, BounceText, RevealDirective, TiltDirective, RouterLink, TranslatePipe, Icon, LanguageToggle, ThemeToggle, MoneyPipe],
+  imports: [Brand, StoreInfo, BounceText, RevealDirective, TiltDirective, RouterLink, TranslatePipe, Icon, LanguageToggle, ThemeToggle, MoneyPipe],
   templateUrl: './guest-home-page.html',
   styleUrl: './guest-home-page.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -135,7 +136,8 @@ export class GuestHomePage {
     { number: '1', file: 'doodle-hoop', width: 600, height: 900, nameKey: 'LANDING.FELT.STEP.1.NAME', textKey: 'LANDING.FELT.STEP.1.TEXT', altKey: 'LANDING.FELT.ALT.DOODLE' },
     { number: '2', file: 'hoop-set', width: 675, height: 900, nameKey: 'LANDING.FELT.STEP.2.NAME', textKey: 'LANDING.FELT.STEP.2.TEXT', altKey: 'LANDING.FELT.ALT.HOOPS' },
     { number: '3', file: 'needle-work', width: 676, height: 900, nameKey: 'LANDING.FELT.STEP.3.NAME', textKey: 'LANDING.FELT.STEP.3.TEXT', altKey: 'LANDING.FELT.ALT.NEEDLE' },
-    { number: '4', file: 'scottish-stand', width: 342, height: 479, nameKey: 'LANDING.FELT.STEP.4.NAME', textKey: 'LANDING.FELT.STEP.4.TEXT', altKey: 'LANDING.FELT.ALT.STAND' },
+    { number: '4', file: 'collie-panel', width: 736, height: 789, nameKey: 'LANDING.FELT.STEP.4.NAME', textKey: 'LANDING.FELT.STEP.4.TEXT', altKey: 'LANDING.FELT.ALT.COLLIE' },
+    { number: '5', file: 'scottish-stand', width: 342, height: 479, nameKey: 'LANDING.FELT.STEP.5.NAME', textKey: 'LANDING.FELT.STEP.5.TEXT', altKey: 'LANDING.FELT.ALT.STAND' },
   ];
 
   readonly frameStyles: FrameStyle[] = [

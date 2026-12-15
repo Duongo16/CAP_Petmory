@@ -943,6 +943,47 @@
   .lp-good-card { padding: 9px; border-radius: 14px; }
 }
 
+/* Nhan "Anh tham khao": anh tranh len tren trang nay la tac pham cua nghe nhan khac, khong phai hang Petmory. */
+.lp-frame-swing,
+.lp-style-photo {
+  position: relative;
+}
+
+.lp-ref-tag {
+  position: absolute;
+  z-index: 1;
+  inset-block-end: 10px;
+  inset-inline-start: 10px;
+  padding: 3px 9px;
+  border-radius: var(--pm-radius-pill);
+  background: rgb(0 0 0 / 0.62);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.4;
+  pointer-events: none;
+}
+
+.lp-frame-swing .lp-ref-tag {
+  inset-block: 10px auto;
+}
+
+.lp-process-photo .lp-ref-tag {
+  inset-block-end: 20px;
+  inset-inline-start: 20px;
+}
+
+.lp-ref-tag-cover {
+  inset-block-end: 0;
+  inset-inline: auto 0;
+}
+
+.lp-footer-store {
+  padding-top: 24px;
+  border-top: 1px solid var(--pm-night-line);
+}
+
 .lp-footer-credit {
   font-size: 12px;
   color: var(--pm-on-night-muted);

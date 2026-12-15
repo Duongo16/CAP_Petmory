@@ -25,7 +25,7 @@ const ENTRIES = [
     code: 'PRICE', topic: 'PRODUCT', sortOrder: 10, starter: true,
     question: 'Giá sản phẩm bao nhiêu?',
     keywords: ['bao nhieu tien', 'gia bao nhieu', 'gia ca', 'chi phi', 'bang gia', 'het bao nhieu', 'mac khong', 'gia'],
-    answer: 'Giá theo từng loại sản phẩm và kích cỡ:\n{{BANG_GIA}}\n\nGiá đã gồm công làm tay và hộp đựng. Phí vận chuyển do đơn vị giao hàng thu khi giao, không nằm trong số tiền thanh toán trên web.',
+    answer: 'Giá theo từng loại sản phẩm và kích cỡ:\n{{BANG_GIA}}\n\nGiá đã gồm công làm tay và hộp đựng. PETMORY hỗ trợ một phần phí ship, phần còn lại do đơn vị giao hàng thu khi giao và không nằm trong số tiền thanh toán trên web.',
     link: '/shop?tab=custom', followUp: ['SIZES', 'LEAD_TIME', 'PROCESS'],
   },
   {
@@ -53,7 +53,7 @@ const ENTRIES = [
     code: 'PROCESS', topic: 'ORDER', sortOrder: 50, starter: true,
     question: 'Đặt hàng như thế nào?',
     keywords: ['dat hang', 'cach dat', 'quy trinh', 'mua nhu the nao', 'lam sao de mua', 'cach mua', 'buoc nao'],
-    answer: 'Đặt một bé len rất đơn giản:\n1. Tạo hồ sơ thú cưng và tải ảnh của bé\n2. Vào Studio 3D chọn mẫu, phối màu từng vùng, khắc tên\n3. Chọn kích cỡ, thêm vào giỏ và nhập thông tin nhận hàng\n4. Thanh toán bằng mã QR, xưởng bắt đầu làm ngay khi nhận đủ tiền.',
+    answer: 'Đặt một bé len rất đơn giản:\n1. Tạo hồ sơ thú cưng và tải ảnh của bé\n2. Vào Studio 3D chọn mẫu, phối màu từng vùng, khắc tên\n3. Chọn kích cỡ, thêm vào giỏ và nhập thông tin nhận hàng\n4. Thanh toán bằng mã QR, xưởng bắt đầu làm ngay khi nhận đủ tiền.\n5. Làm xong, xưởng gửi ảnh thành phẩm để bạn duyệt, được sửa miễn phí một lần.\n6. Bạn duyệt xong, xưởng mới đóng khung và giao hàng.',
     link: '/studio', followUp: ['PHOTO', 'PAYMENT', 'LEAD_TIME'],
   },
   {
@@ -88,7 +88,7 @@ const ENTRIES = [
     code: 'SHIPPING', topic: 'SHIPPING', sortOrder: 80,
     question: 'Giao hàng thế nào, phí ship bao nhiêu?',
     keywords: ['giao hang', 'van chuyen', 'phi ship', 'ship', 'giao toi', 'nuoc ngoai', 'quoc te', 'tinh nao'],
-    answer: 'PETMORY giao hàng trong nước, khoảng {{SO_NGAY_GIAO}} ngày sau khi xưởng làm xong. Phí vận chuyển do đơn vị giao hàng thu trực tiếp khi giao, không tính vào số tiền thanh toán trên web. Hiện chưa nhận giao quốc tế.',
+    answer: 'PETMORY giao hàng trong nước, khoảng {{SO_NGAY_GIAO}} ngày sau khi xưởng làm xong. PETMORY hỗ trợ một phần phí ship, phần còn lại do đơn vị giao hàng thu khi giao và không nằm trong số tiền thanh toán trên web. Hiện chưa nhận giao quốc tế.',
     link: '/orders', followUp: ['LEAD_TIME'],
   },
   {

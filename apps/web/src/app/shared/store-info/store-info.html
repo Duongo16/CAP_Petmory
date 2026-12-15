@@ -1,0 +1,28 @@
+<div class="store">
+  <dl class="store-facts">
+    <div>
+      <dt>{{ 'FOOTER.SELLER' | translate }}</dt>
+      <dd>{{ 'FOOTER.SELLER_NAME' | translate }}</dd>
+    </div>
+    <div>
+      <dt>{{ 'FOOTER.ADDRESS' | translate }}</dt>
+      <dd>{{ 'FOOTER.ADDRESS_VALUE' | translate }}</dd>
+    </div>
+  </dl>
+
+  <nav class="store-policies" [attr.aria-label]="'FOOTER.POLICIES' | translate">
+    <span class="store-label">{{ 'FOOTER.POLICIES' | translate }}</span>
+    <ul>
+      @for (policy of policies; track policy.topic) {
+        <li><a [routerLink]="['/policies', policy.topic]">{{ policy.nameKey | translate }}</a></li>
+      }
+    </ul>
+  </nav>
+
+  @if (social()) {
+    <div class="store-social">
+      <span class="store-label">{{ 'FOOTER.FOLLOW' | translate }}</span>
+      <pm-social-links variant="full" />
+    </div>
+  }
+</div>

@@ -52,12 +52,8 @@
     background: var(--pm-info);
   }
 
-  &[data-tone='tiktok'] .glyph {
-    background: var(--pm-text);
-  }
-
-  &[data-tone='zalo'] .glyph {
-    background: var(--pm-accent);
+  &[data-tone='instagram'] .glyph {
+    background: linear-gradient(45deg, #f09433, #dc2743 55%, #bc1888);
   }
 }
 

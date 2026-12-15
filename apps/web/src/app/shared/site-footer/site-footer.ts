@@ -3,6 +3,7 @@ import { RouterLink } from '@angular/router';
 import { TranslatePipe } from '@ngx-translate/core';
 import { Brand } from '../brand/brand';
 import { SocialLinks } from '../social-links/social-links';
+import { StoreInfo } from '../store-info/store-info';
 
 export interface FooterLink {
   path: string;
@@ -18,7 +19,7 @@ export interface FooterLink {
 @Component({
   selector: 'pm-site-footer',
   standalone: true,
-  imports: [RouterLink, TranslatePipe, Brand, SocialLinks],
+  imports: [RouterLink, TranslatePipe, Brand, SocialLinks, StoreInfo],
   templateUrl: './site-footer.html',
   styleUrl: './site-footer.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,

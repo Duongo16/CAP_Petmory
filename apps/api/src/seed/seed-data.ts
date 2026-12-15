@@ -79,7 +79,7 @@ export const PRODUCT_LIST: ProductTypeInit[] = [
     code: 'PT-01',
     name: 'Tượng len chọc',
     description: 'Tượng toàn thân, sản phẩm chủ lực',
-    material: 'Vải tái chế cao cấp',
+    material: 'Len Merino',
     sortOrder: 1,
     sizes: [
       { code: 'FIG-S', displayName: 'Nhỏ', dimensions: 'Cao khoảng 8 cm', explainer: 'Vừa lòng bàn tay, hợp để bàn làm việc hoặc kệ nhỏ. Thể hiện được dáng, màu lông chủ đạo và một phụ kiện đơn giản. Các đốm lông nhỏ sẽ được giản lược.', price: '450000', productionDays: 7, minPhotos: 1, maxAccessories: 1 },
@@ -91,7 +91,7 @@ export const PRODUCT_LIST: ProductTypeInit[] = [
     code: 'PT-02',
     name: 'Móc khóa len chọc',
     description: 'Quà nhỏ, mang theo hằng ngày',
-    material: 'Vải tái chế cao cấp',
+    material: 'Len Merino',
     sortOrder: 2,
     sizes: [
       { code: 'KEY-S', displayName: 'Một cỡ', dimensions: 'Khoảng 5 cm, phần đầu', explainer: 'Chỉ làm phần đầu, giữ lại những nét dễ nhận ra nhất: màu lông, dáng tai, mắt và mũi. Nhẹ, bền, mang theo được hằng ngày.', price: '250000', productionDays: 5, minPhotos: 1, maxAccessories: 1 },
@@ -101,19 +101,19 @@ export const PRODUCT_LIST: ProductTypeInit[] = [
     code: 'PT-03',
     name: 'Tranh len chọc nổi',
     description: 'Chân dung đắp nổi trong khung',
-    material: 'Vải tái chế và khung gỗ',
+    material: 'Len Merino, khung gỗ, mặt mica',
     sortOrder: 3,
     sizes: [
-      { code: 'POR-S', displayName: 'Nhỏ', dimensions: 'Khung 15 x 15 cm', explainer: 'Chân dung cận mặt một bé. Tập trung vào khuôn mặt và ánh mắt.', price: '650000', productionDays: 8, minPhotos: 1, maxAccessories: 1 },
-      { code: 'POR-M', displayName: 'Vừa', dimensions: 'Khung 20 x 20 cm', explainer: 'Chân dung nửa thân một bé, có nền đơn giản.', price: '950000', productionDays: 11, minPhotos: 1, maxAccessories: 2 },
-      { code: 'POR-L', displayName: 'Lớn', dimensions: 'Khung 25 x 25 cm', explainer: 'Làm được một tới hai bé, toàn thân, nền có chi tiết. Treo tường như một bức tranh thật.', price: '1450000', productionDays: 15, minPhotos: 1, maxAccessories: 3 },
+      { code: 'POR-S', displayName: 'Nhỏ', dimensions: 'Khung 15 x 15 cm', explainer: 'Chân dung cận mặt một bé. Tập trung vào khuôn mặt và ánh mắt.', price: '1200000', productionDays: 8, minPhotos: 1, maxAccessories: 1 },
+      { code: 'POR-M', displayName: 'Vừa', dimensions: 'Khung 20 x 20 cm', explainer: 'Chân dung nửa thân một bé, có nền đơn giản.', price: '1450000', productionDays: 11, minPhotos: 1, maxAccessories: 2 },
+      { code: 'POR-L', displayName: 'Lớn', dimensions: 'Khung 25 x 25 cm', explainer: 'Làm được một tới hai bé, toàn thân, nền có chi tiết. Treo tường như một bức tranh thật.', price: '1800000', productionDays: 15, minPhotos: 1, maxAccessories: 3 },
     ],
   },
   {
     code: 'PT-04',
     name: 'Bộ nhiều bé',
     description: 'Nhiều thú cưng chung một đế',
-    material: 'Vải tái chế cao cấp',
+    material: 'Len Merino',
     sortOrder: 4,
     sizes: [
       { code: 'SET-2', displayName: 'Hai bé', dimensions: 'Hai bé trên một đế', explainer: 'Mỗi bé chọn size riêng. Giá bằng tổng giá từng bé cộng phụ phí đế chung.', price: '1600000', productionDays: 18, minPhotos: 2, maxAccessories: 4 },
@@ -124,7 +124,7 @@ export const PRODUCT_LIST: ProductTypeInit[] = [
     code: 'PT-05',
     name: 'Hộp trưng bày kỷ niệm',
     description: 'Tượng, đế khắc chữ và hộp kính',
-    material: 'Vải tái chế, gỗ và kính',
+    material: 'Len Merino, gỗ và kính',
     sortOrder: 5,
     sizes: [
       { code: 'BOX-M', displayName: 'Vừa', dimensions: 'Tượng size vừa trong hộp kính', explainer: 'Kèm đế khắc tên và ngày tháng. Dành cho nhu cầu tưởng nhớ, giữ sản phẩm sạch bụi lâu dài.', price: '1150000', productionDays: 14, minPhotos: 1, maxAccessories: 3 },
@@ -157,7 +157,7 @@ export interface SeedPackaging extends SeedDisplayBase {
 /** Hop va khung mau. Quan ly sua gia o trang danh muc, gieo lai khong ghi de gia da sua. */
 export const PACKAGING_LIST: SeedPackaging[] = [
   { kind: 'BOX', code: 'BOX-KRAFT', displayName: 'Hộp giấy kraft', description: 'Hộp giấy kraft có lót xốp, đi kèm mọi đơn.', priceDelta: '0', sortOrder: 1 },
-  { kind: 'BOX', code: 'BOX-GIFT', displayName: 'Hộp quà nam châm', description: 'Hộp cứng nắp nam châm, kèm thiệp viết tay.', priceDelta: '59000', sortOrder: 2 },
+  { kind: 'BOX', code: 'BOX-GIFT', displayName: 'Hộp quà nam châm', description: 'Hộp cứng nắp nam châm, kèm Story Card.', priceDelta: '59000', sortOrder: 2 },
   { kind: 'BOX', code: 'BOX-WOOD', displayName: 'Hộp gỗ khắc tên', description: 'Hộp gỗ thông, khắc tên bé trên nắp.', priceDelta: '149000', sortOrder: 3 },
   { kind: 'FRAME', code: 'FRAME-ACRYLIC', displayName: 'Lồng mica trong', description: 'Lồng mica trong suốt chống bụi, đặt trùm lên tượng.', priceDelta: '129000', sortOrder: 1 },
   { kind: 'FRAME', code: 'FRAME-SHADOW', displayName: 'Khung hộp treo tường', description: 'Khung gỗ sâu lòng, treo tường, mặt kính.', priceDelta: '189000', sortOrder: 2 },

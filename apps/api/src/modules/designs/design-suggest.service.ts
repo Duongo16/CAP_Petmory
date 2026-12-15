@@ -457,7 +457,7 @@ function matchAskWords(zones: string[]): string {
 /** Loi dan dat, dat gioi han cua cau tra loi. */
 function systemWords(): string {
   return [
-    'Bạn là người tư vấn màu cho một xưởng làm thú nhồi bông thủ công từ len tái chế.',
+    'Bạn là người tư vấn màu cho một xưởng làm thú nhồi bông thủ công từ len Merino.',
     'Bạn chỉ được chọn trong danh sách mẫu nền và bảng mã màu được cung cấp.',
     'Không được nghĩ ra mã mới. Không được mô tả hình dáng mới.',
     'Trả lời bằng đúng một cấu trúc dữ liệu, không thêm lời dẫn nào khác.',

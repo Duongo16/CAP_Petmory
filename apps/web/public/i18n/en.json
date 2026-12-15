@@ -114,7 +114,7 @@
     "REGISTER_LINK": "Become a member",
     "HAVE_ACCOUNT": "Already have an account?",
     "LOGIN_LINK": "Sign in",
-    "SAFE_NOTE": "Your details and your memories are kept to a 100% safe standard",
+    "SAFE_NOTE": "Your details and memories are only used to make and deliver your order, never shared",
     "FULL_NAME_PLACEHOLDER": "Your name",
     "PHONE": "Phone number",
     "PHONE_NOTE": "for workshop updates",
@@ -331,7 +331,7 @@
     "ADD_IN_HOUR": "Add to cart",
     "ADDED": "Added to cart",
     "NONE_YET_PHOTO": "No product photo yet",
-    "HANDMADE_NOTE": "Every piece is handmade from recycled materials, for a cleaner planet.",
+    "HANDMADE_NOTE": "Every piece is handmade from Merino wool, with a wooden frame and an acrylic front.",
     "DIMENSIONS": "Dimensions",
     "SEARCH_PLACEHOLDER": "Search by product name…",
     "NO_MATCH": "No product matches that keyword",
@@ -353,7 +353,7 @@
     "SPEC_PHOTO": "Photos needed",
     "DETAIL_TOGGLE": "Full description",
     "EYEBROW": "KEEPSAKES MADE BY HAND",
-    "SUB": "Each piece is its own story, in a choice of sizes. A maker works every strand of fine wool by hand, following the real coat, the real face and the spirit of your pet.",
+    "SUB": "Each piece is its own story, in a choice of sizes. A maker works every strand of Merino wool by hand, following the real coat, the real face and the spirit of your pet.",
     "COUNTER_REVIEWS": "Reviews written",
     "COUNTER_SCORE": "How happy owners are",
     "SEARCH": "Search by name, material or size...",
@@ -384,16 +384,16 @@
     },
     "CRUMBS": "Breadcrumb",
     "PROMISE": "Made exactly from the design you chose",
-    "TAG_MATERIAL": "100% natural wool and recycled fabric",
+    "TAG_MATERIAL": "Merino wool, wooden frame, acrylic front",
     "TAG_HANDMADE": "Shaped by hand from your photograph",
-    "STAGE_NOTE": "A original piece made by a Petmory maker",
+    "STAGE_NOTE": "3D illustration. The real piece is handmade from your pet's photos",
     "PROMISE_TITLE": "A keepsake that holds the love",
     "PROMISE_TEXT": "Every strand is felted with care, following the 3D model, the colour of each zone and the engraving in your design.",
     "BADGE_MOST_ORDERED": "MOST ORDERED KEEPSAKE",
     "CODE": "Code:",
     "REVIEW_COUNT": "{{count}} reviews",
-    "FREE_SHIPPING": "Nationwide delivery, shipping paid on delivery",
-    "SHIPPING_NOTE": "A gift box and a handwritten card are included",
+    "FREE_SHIPPING": "Nationwide delivery, Petmory covers part of the shipping fee",
+    "SHIPPING_NOTE": "Includes a gift box and a Story Card",
     "STEP_SIZE": "Choose portrait size",
     "STEP_BASE": "2. Stand and display case",
     "BASE_FREE_NAME": "Engraving of the name is included",
@@ -409,9 +409,9 @@
     "NOTE_EYES": "Glass eyes set by hand",
     "NOTE_EYES_TEXT": "The eyes are glazed to carry depth, so the mischief or the gentle warmth of your friend comes through.",
     "NOTE_COAT": "Coat colours blended by eye",
-    "NOTE_COAT_TEXT": "A maker blends four to eight shades of natural wool to reach a true gradient from the back to the chest.",
-    "PROCESS_TITLE": "Four steps from photograph to keepsake",
-    "PROCESS_TEXT": "Choose a portrait model, set its colours and upload reference photos. The workshop uses your design and photos to felt the portrait and finish the frame. Production time depends on size.",
+    "NOTE_COAT_TEXT": "A maker blends several shades of Merino wool to match the coat and the markings on your pet's face.",
+    "PROCESS_TITLE": "Five steps from photograph to keepsake",
+    "PROCESS_TEXT": "You send photos, pick a frame and set the colours. The workshop felts the portrait from your design, then sends a photo of the finished piece for your approval (one free revision) before framing and delivery. Production time depends on size.",
     "CARE_TITLE": "Keeping a wool keepsake well",
     "CARE_TEXT": "Keep it somewhere dry and out of long direct sunlight, since ultraviolet light fades wool. Brush dust away with a soft brush, or blow it off with a hairdryer on cool. Never wash or wring it. If a strand fluffs up, trim it close with small scissors rather than pulling it.",
     "START_DESIGN": "Start designing"
@@ -613,7 +613,7 @@
       "STAND": "Portrait details",
       "DETAILS": "Portrait details",
       "PHOTOS": "Your pet’s photos",
-      "SHOWCASE": "The real finished piece"
+      "SHOWCASE": "Reference finished piece"
     },
     "SUGGEST_LINK": "Not sure? Send a photo for a suggestion",
     "TAG_PLACEHOLDER": "Pet name",
@@ -715,15 +715,15 @@
       "FIX": "Fix it"
     },
     "SHOWCASE": {
-      "DISCLAIMER": "This is an illustration of the finished product",
+      "DISCLAIMER": "A reference photo showing the style of a finished piece, not a Petmory product",
       "SHAPE_LABEL": "Crop Shape",
       "SHAPE_SQUARE": "Square Cut",
       "SHAPE_ROUND": "Round Cut",
       "SHAPE_RECT": "Rectangle",
       "EYEBROW": "MASTERPIECE COMPLETE",
-      "TITLE": "Real Finished Keepsake Showcase",
+      "TITLE": "What a finished piece looks like",
       "SUB": "Each needle-felted keepsake is one-of-a-kind, handcrafted wool fiber by fiber by Petmory artisans to capture your pet's spirit and soulful eyes.",
-      "GALLERY_TITLE": "Artisan Real-Life Gallery",
+      "GALLERY_TITLE": "Reference gallery",
       "GALLERY_HINT": "Click any finished piece to inspect it in the interactive 3D viewer",
       "FLIP_FRONT": "View Front",
       "FLIP_BACK": "View Back",
@@ -732,8 +732,8 @@
       "RESET_VIEW": "Front View",
       "DRAG_HINT": "Drag to spin in 360° and inspect every angle",
       "CRAFT_TITLE": "Handcrafted Excellence",
-      "CRAFT_WOOL_TITLE": "100% Pure Natural Wool",
-      "CRAFT_WOOL_DESC": "Premium natural wool fibers, rich warm tones that stand the test of time.",
+      "CRAFT_WOOL_TITLE": "Merino wool",
+      "CRAFT_WOOL_DESC": "Soft Merino fibre that takes colour warmly and holds its shape.",
       "CRAFT_NEEDLE_TITLE": "Layered 3D Needle Felting",
       "CRAFT_NEEDLE_DESC": "Soulful eyes, nose texture, and realistic fur depth sculpted by hand.",
       "CRAFT_HOOP_TITLE": "Natural Wooden Hoop",
@@ -744,7 +744,7 @@
       "COMPLETED_BADGE": "Your pet's keepsake is ready!",
       "BACK_STAMP": "PETMORY ARTISAN • HANDMADE WITH LOVE",
       "BACK_LABEL": "HANDCRAFTED KEEPSAKE",
-      "ORIGINAL_PHOTO": "Authentic studio photograph",
+      "ORIGINAL_PHOTO": "Reference photo",
       "BORN_TITLE": "A new keepsake is born",
       "STEP_FELT": "Needle felting",
       "STEP_FRAME": "Framing",
@@ -818,10 +818,10 @@
     }
   },
   "HOME": {
-    "BADGE": "HANDMADE • RECYCLED MATERIAL • 100% PERSONALISED",
+    "BADGE": "HANDMADE • MERINO WOOL • MADE FROM YOUR PHOTOS",
     "TITLE_LEAD": "Keep their likeness, in something",
     "TITLE_ACCENT": "you can hold",
-    "DESCRIPTION": "From the photographs you love, our makers work feeling into every strand of natural wool, keeping the bright eyes and the memory whole.",
+    "DESCRIPTION": "From the photographs you love, our makers work feeling into every strand of Merino wool, keeping the bright eyes and the memory.",
     "CREATE_PET": "Shop felt portraits",
     "EXPLORE": "Browse the collection",
     "STAT_MADE": "Over 4,200 pets portrayed",
@@ -831,7 +831,7 @@
       "BY": "Maker Mai Lan, 16 hours, one of a kind",
       "UNIQUE": "One of a kind",
       "WARRANTY": "Warranty under Petmory policy",
-      "MATERIAL": "100% natural wool",
+      "MATERIAL": "Merino wool, wooden frame, acrylic front",
       "PET": "Mochi the Corgi"
     },
     "POINT": {
@@ -844,8 +844,8 @@
         "OVERLAY": "Choose the pose, the eye colour, a collar bell, or their name engraved."
       },
       "HANDMADE": {
-        "NAME": "100% handmade wool",
-        "OVERLAY": "Worked entirely by hand from natural wool and recycled woven fibre."
+        "NAME": "Hand-felted wool",
+        "OVERLAY": "Felted by hand from Merino wool, set in a wooden frame with an acrylic front."
       },
       "DELIVERY": {
         "NAME": "Delivery and inspection",
@@ -870,7 +870,7 @@
       "SPIN_SUB": "True to life"
     },
     "PROCESS_EYEBROW": "FROM PHOTOGRAPH TO KEEPSAKE",
-    "PROCESS": "Four steps, every detail cared for",
+    "PROCESS": "Five steps, every detail cared for",
     "PROCESS_SUB": "Open at every stage, with you alongside and approving each stitch.",
     "STEP": {
       "1": {
@@ -886,8 +886,12 @@
         "OVERLAY": "Thousands of needle pokes shape the face, then a quality checklist is completed before packing."
       },
       "4": {
-        "NAME": "Boxing and sending",
-        "OVERLAY": "Lightly scented, boxed in wood with a handwritten thank you, sent to your door."
+        "NAME": "Approve the finished photo",
+        "OVERLAY": "The workshop sends a photo of the finished piece for your approval before framing, with one free revision."
+      },
+      "5": {
+        "NAME": "Framing and sending",
+        "OVERLAY": "Once you approve, the piece is framed, boxed with a Story Card and sent to your door."
       }
     },
     "STORY_EYEBROW": "FROM THE HEART",
@@ -914,7 +918,7 @@
     "NEWSLETTER_PLACEHOLDER": "Your email address...",
     "NEWSLETTER_SUBMIT": "Subscribe",
     "NEWSLETTER_DONE": "Thank you. We will write to this address.",
-    "LABEL": "HANDMADE • RECYCLED MATERIAL",
+    "LABEL": "HANDMADE • MERINO WOOL",
     "TITLE": "Keep their likeness, in something you can hold"
   },
   "CART": {
@@ -923,7 +927,7 @@
     "KEEP_BROWSING": "Keep choosing keepsakes",
     "CRUMB_HERE": "Keepsake cart",
     "CHIP_COUNT": "{{count}} made-to-order keepsakes",
-    "CHIP_HANDMADE": "100% handmade from sheep's wool",
+    "CHIP_HANDMADE": "Handmade from Merino wool",
     "CHIP_PREVIEW": "Made from the 3D design you chose",
     "EMPTY": "Your cart is empty.",
     "VIEW_PRODUCTS": "See products",
@@ -947,7 +951,7 @@
     "UNIT_PRICE": "Unit price:",
     "ARTISAN_TITLE": "Working with our made-to-order artisans",
     "ARTISAN_TEXT": "Every piece is a one-of-a-kind, 100% handmade work. Once paid, the workshop follows the 3D design, colour codes and engraving you chose. You can follow the progress in My orders.",
-    "CRAFT_TITLE": "4 steps to recreate your pet's keepsake",
+    "CRAFT_TITLE": "5 steps to recreate your pet's keepsake",
     "CRAFT_LEAD": "Crafting time: {{count}} days",
     "CRAFT": {
       "STEP_1": "STEP 1",
@@ -960,8 +964,11 @@
       "NAME_3": "Finish the details",
       "NOTE_3": "Eyes and nose shaped as in the design",
       "STEP_4": "STEP 4",
-      "NAME_4": "Pack the keepsake box",
-      "NOTE_4": "Frame the portrait and hand it over"
+      "NAME_4": "Approve the finished photo",
+      "NOTE_4": "You check the photo, with one free revision",
+      "STEP_5": "STEP 5",
+      "NAME_5": "Frame and deliver",
+      "NOTE_5": "Frame the portrait and hand it over"
     },
     "ADD_ACCESSORY": "Add a keepsake accessory",
     "PRIVACY_NOTE": "Your pet's information and photos stay completely private",
@@ -972,9 +979,9 @@
     "LEAD_TIME": "Completion time",
     "LEAD_VALUE": "{{count}} handmade days",
     "SUBTOTAL": "Subtotal",
-    "SHIPPING_FEE_NOTE": "Shipping is collected by the carrier on delivery and is not included in this amount.",
+    "SHIPPING_FEE_NOTE": "Petmory covers part of the shipping fee. The rest is collected by the carrier on delivery and is not included in this amount.",
     "SHIPPING": "Shipping",
-    "SHIPPING_COVERED": "Collected by the carrier on delivery",
+    "SHIPPING_COVERED": "Partly covered, the rest paid on delivery",
     "FREE": "ON DELIVERY",
     "VOUCHER": "Thank-you voucher",
     "VOUCHER_HINT": "Enter a voucher code…",
@@ -985,7 +992,7 @@
     "CHECKOUT": "Proceed to order",
     "PROMISE_CHECK": "Inspect the goods before accepting",
     "PROMISE_WARRANTY": "Warranty under Petmory policy",
-    "PROMISE_GIFT": "Comes with a wooden gift box and a handwritten thank-you card",
+    "PROMISE_GIFT": "Comes with a Story Card about your pet",
     "ADVICE_TITLE": "Need help choosing?",
     "ADVICE_SUB": "Our artisans are ready to listen",
     "ADVICE_GO": "Ask the community",
@@ -994,7 +1001,7 @@
     "ALSO_SUB": "Thoughtful companions for a framed needle-felted portrait",
     "ALSO_ADD": "See item",
     "SUGGEST": {
-      "BADGE_PROTECT": "100% protected",
+      "BADGE_PROTECT": "Dust-proof",
       "BADGE_SACRED": "Cherished keepsake",
       "BADGE_DESK": "Desk"
     },
@@ -1009,7 +1016,7 @@
   "CHECKOUT": {
     "TITLE": "Delivery details",
     "OF_THREE": "STEP 1 OF 3",
-    "SAFE": "100% secure",
+    "SAFE": "Your details kept private",
     "STEP_DELIVERY": "Delivery details",
     "STEP_PAYMENT": "QR payment",
     "STEP_DONE": "Order complete",
@@ -1027,9 +1034,9 @@
     "CONFIRM": "Confirm and pay",
     "ORDER_OF_VERSION": "Order summary",
     "COUNT_ITEM": "{{count}} items",
-    "ITEM_NOTE": "100% handmade recycled wool",
+    "ITEM_NOTE": "Hand-felted Merino wool",
     "SHIPPING": "Shipping",
-    "SHIPPING_ON_DELIVERY": "Collected on delivery",
+    "SHIPPING_ON_DELIVERY": "Partly covered, the rest paid on delivery",
     "SHIPPING_SELF": "Paid by you",
     "TOTAL": "Total",
     "PLEDGE_WARRANTY": "Warranty under Petmory policy",
@@ -2161,13 +2168,17 @@
     "FOLLOW": "Follow us",
     "EXPLORE": "Explore",
     "SUPPORT": "Support",
-    "RIGHTS": "Keeping pet memories in recycled wool."
+    "RIGHTS": "Keeping pet memories in hand-felted Merino wool.",
+    "SELLER": "Seller",
+    "SELLER_NAME": "PETMORY",
+    "ADDRESS": "Address",
+    "ADDRESS_VALUE": "Ha Dong Ward, Hanoi",
+    "POLICIES": "Policies"
   },
   "SOCIAL": {
     "FACEBOOK": "Facebook",
-    "TIKTOK": "TikTok",
-    "ZALO": "Zalo",
-    "OPEN": "Open {{name}} in a new tab"
+    "OPEN": "Open {{name}} in a new tab",
+    "INSTAGRAM": "Instagram"
   },
   "COMMUNITY": {
     "TITLE": "PETMORY community",
@@ -2510,7 +2521,7 @@
       "WALL_TITLE": "Every frame, a familiar face",
       "WALL_SUB": "Hover over a frame and it will swing hello.",
       "HOW_EYEBROW": "How we make it",
-      "HOW_TITLE": "From one photo to a wool portrait",
+      "HOW_TITLE": "From one photo to a wool portrait, in five steps",
       "STEP": {
         "1": {
           "NAME": "Send a photo",
@@ -2525,8 +2536,12 @@
           "TEXT": "Thousands of tiny needle pokes firm the wool and build the fur layer by layer until your pet appears."
         },
         "4": {
-          "NAME": "Hang it and keep it",
-          "TEXT": "The portrait is framed, packed with care and delivered to your door, ready for the wall or a shelf."
+          "NAME": "Approve the finished photo",
+          "TEXT": "Before framing, the workshop sends you a photo of the finished portrait. If anything is off, tell us and we fix it once for free."
+        },
+        "5": {
+          "NAME": "Frame and deliver",
+          "TEXT": "Once you approve, the portrait is framed, packed with care and delivered to your door, ready for the wall or a shelf."
         }
       },
       "STYLES_EYEBROW": "Pick a frame",
@@ -2558,7 +2573,8 @@
         "STAND": "Framed wool portrait of a Scottish Fold cat on a wooden stand",
         "SHEPHERD": "Needle-felted German Shepherd leaning out of a name-carved wooden frame"
       },
-      "CREDIT": "Sample photos: works by @thevo.sculptor, Kim Karanikolaou and other needle-felting artists."
+      "CREDIT": "Reference photos: works by @thevo.sculptor, Kim Karanikolaou and other needle-felting artists, not Petmory products.",
+      "REF_TAG": "Reference photo"
     },
     "FX": {
       "DIARY_DATE": "SUNDAY · 05.12",
@@ -2743,5 +2759,40 @@
     "PASSWORD_WRONG": "The current password is wrong, or the new one is the same as the old one.",
     "PASSWORD_MISMATCH": "The two new passwords do not match.",
     "PASSWORD_INVALID": "Fill in every field; the new password needs at least 8 characters."
+  },
+  "POLICY": {
+    "EYEBROW": "Shop policies",
+    "TITLE": "Petmory policies",
+    "SUB": "Returns, privacy and delivery for portraits made from your photos and for ready-made goods. For anything else, message Petmory on Facebook or Instagram.",
+    "NAV": "Policies",
+    "RETURNS": {
+      "NAME": "Returns",
+      "ITEMS": {
+        "1": "Portraits made from your photos are one of a kind. Before framing, Petmory sends you a photo of the finished piece to approve, with one free revision if something is off.",
+        "2": "Once you approve and the portrait is framed, Petmory does not accept returns for a change of mind.",
+        "3": "Broken or damaged in transit, or different from the version you approved: tell Petmory within 48 hours of delivery, with photos or an unboxing video. Petmory repairs, remakes or refunds depending on the damage.",
+        "4": "Ready-made goods: exchanged or refunded for a workshop fault, reported within 48 hours of delivery and unused.",
+        "5": "You can cancel an unpaid order yourself under Orders. For a paid order the workshop has not started, message Petmory for a refund."
+      }
+    },
+    "PRIVACY": {
+      "NAME": "Privacy",
+      "ITEMS": {
+        "1": "Petmory keeps your name, phone number, email, delivery address and the pet photos you send, only to make and deliver your order, look after you as a customer and keep your pet's journal.",
+        "2": "Your pet's photos and photos of the finished piece are never used in advertising without your consent.",
+        "3": "Petmory does not sell or hand your details to anyone else. The carrier only receives your name, phone number and address to deliver.",
+        "4": "Payment is by bank transfer with a QR code; Petmory does not store your card or bank account details.",
+        "5": "You can edit your details on your account page, or message Petmory to delete your account and data."
+      }
+    },
+    "SHIPPING": {
+      "NAME": "Delivery",
+      "ITEMS": {
+        "1": "Petmory delivers nationwide through a carrier; international delivery is not available yet.",
+        "2": "Delivery time is the handmade time (shown per size on the product page) plus shipping after you approve the finished photo.",
+        "3": "Petmory covers part of the shipping fee. The rest is collected by the carrier on delivery and is not part of the amount paid on the website.",
+        "4": "Portraits are wrapped against knocks and boxed with a Story Card. You can inspect the parcel before accepting it."
+      }
+    }
   }
 }
