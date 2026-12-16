@@ -84,7 +84,7 @@ export class TodayPage implements OnInit {
   /** Ba buc tranh len troi trong the Studio; slot quyet dinh vi tri va nhip troi. */
   readonly promoFloats = [
     { slot: 'a', file: 'ginger-frame-cut', width: 374, height: 390 },
-    { slot: 'b', file: 'calico-frame-cut', width: 211, height: 268 },
+    { slot: 'b', file: 'pom-frame', width: 800, height: 1000 },
     { slot: 'c', file: 'scottish-frame-cut', width: 316, height: 370 },
   ];
   private readonly destroyRef = inject(DestroyRef);

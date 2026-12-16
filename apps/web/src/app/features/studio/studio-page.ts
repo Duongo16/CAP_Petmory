@@ -300,6 +300,21 @@ export class StudioPage implements OnInit {
   /** So lan kich hoat man ra mat o buoc Thanh pham. */
   readonly showcaseRevealTrigger = signal<number>(0);
 
+  /** Anh thanh pham that cua xuong Petmory (khung go noi 3D) cho buoc Thanh pham. */
+  readonly showcasePhotos = [
+    { src: '/img/landing/felt/pom-frame.webp', nameKey: 'STUDIO.SHOWCASE.PHOTO.POM' },
+    { src: '/img/landing/felt/persian-frame.webp', nameKey: 'STUDIO.SHOWCASE.PHOTO.PERSIAN' },
+    { src: '/img/landing/felt/silver-cat-frame.webp', nameKey: 'STUDIO.SHOWCASE.PHOTO.SILVER_CAT' },
+  ];
+  readonly showcasePhoto = signal(0);
+
+  /** Doi anh thanh pham dang treo va phat lai man ra mat. */
+  pickShowcasePhoto(index: number): void {
+    if (index === this.showcasePhoto()) return;
+    this.showcasePhoto.set(index);
+    this.showcaseRevealTrigger.update((v) => v + 1);
+  }
+
   readonly guideOpen = signal(false);
 
   /** Cac diem nhan cua huong dan; muc giai thich o ngan keo doi noi dung theo buoc dang mo. */

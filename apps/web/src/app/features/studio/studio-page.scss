@@ -1973,6 +1973,7 @@ ul {
 // The thong tin don cho tac pham len choc thuc te
 .showcase-single-card {
   display: flex;
+  flex-direction: column;
   gap: var(--pm-space-3);
   padding: var(--pm-space-3);
   border-radius: var(--pm-radius-md, 12px);
@@ -1980,12 +1981,31 @@ ul {
   border: 1px solid var(--pm-border);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
   margin-block: var(--pm-space-3);
-  align-items: center;
+  align-items: stretch;
+
+  .showcase-thumbs {
+    display: flex;
+    gap: var(--pm-space-2);
+  }
 
   .single-card-thumb {
     inline-size: 76px;
     block-size: 96px;
     flex-shrink: 0;
+    padding: 0;
+    cursor: pointer;
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+    transition: outline-color 140ms ease, transform 140ms ease;
+
+    &:hover {
+      transform: translateY(-2px);
+    }
+
+    &.on {
+      outline-color: var(--pm-accent);
+    }
+
     border-radius: 8px;
     overflow: hidden;
     background: #f3f4f6;

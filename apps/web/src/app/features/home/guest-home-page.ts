@@ -20,6 +20,8 @@ interface FeltPhoto {
   file: string;
   width: number;
   height: number;
+  /** Anh tac pham cua nghe nhan khac (gan nhan "Anh tham khao"); khong co la anh that cua xuong Petmory. */
+  ref?: boolean;
 }
 
 /** Khung treo tren buc tuong o man dau; slot quyet dinh vi tri va nhip dung dua. */
@@ -27,11 +29,11 @@ interface CoverFrame extends FeltPhoto {
   slot: 'a' | 'b' | 'c';
 }
 
-/** Mot khung tren buc tuong ky niem: goc treo lech, so cot chiem, nhan kieu khung. */
+/** Mot khung tren buc tuong ky niem: goc treo lech, so cot chiem, nhan ten giong cua be. */
 interface WallFrame extends FeltPhoto {
   tilt: number;
   span: number;
-  styleKey: string;
+  petKey: string;
   altKey: string;
 }
 
@@ -43,8 +45,8 @@ interface ProcessStep extends FeltPhoto {
   altKey: string;
 }
 
-/** Mot dang khung de khach chon. */
-interface FrameStyle extends FeltPhoto {
+/** Mot co khung go noi 3D de khach chon (san pham chi co mot kieu khung nay). */
+interface FrameSize extends FeltPhoto {
   nameKey: string;
   textKey: string;
   altKey: string;
@@ -109,10 +111,11 @@ export class GuestHomePage {
     { icon: 'users', tone: 'memorial', nameKey: 'LANDING.FEATURE.COMMUNITY.NAME', textKey: 'LANDING.FEATURE.COMMUNITY.TEXT' },
   ];
 
+  /** Man dau chi treo anh that cua xuong Petmory. */
   readonly coverFrames: CoverFrame[] = [
-    { slot: 'a', file: 'chihuahua-oval', width: 675, height: 900 },
-    { slot: 'b', file: 'shepherd-frame', width: 600, height: 900 },
-    { slot: 'c', file: 'ginger-frame', width: 389, height: 589 },
+    { slot: 'a', file: 'pom-frame', width: 800, height: 1000 },
+    { slot: 'b', file: 'silver-cat-frame', width: 800, height: 1000 },
+    { slot: 'c', file: 'persian-frame', width: 800, height: 1000 },
   ];
 
   readonly marquee = [
@@ -124,27 +127,27 @@ export class GuestHomePage {
   ];
 
   readonly wallFrames: WallFrame[] = [
-    { file: 'bulldog-oval', width: 600, height: 900, tilt: -3, span: 2, styleKey: 'LANDING.FELT.STYLE.OVAL', altKey: 'LANDING.FELT.ALT.BULLDOG' },
-    { file: 'scottish-frame', width: 341, height: 480, tilt: 2, span: 1, styleKey: 'LANDING.FELT.STYLE.WOOD', altKey: 'LANDING.FELT.ALT.SCOTTISH' },
-    { file: 'calico-frame', width: 342, height: 479, tilt: -2, span: 1, styleKey: 'LANDING.FELT.STYLE.BLACK', altKey: 'LANDING.FELT.ALT.CALICO' },
-    { file: 'collie-panel', width: 736, height: 789, tilt: 3, span: 2, styleKey: 'LANDING.FELT.STYLE.PANEL', altKey: 'LANDING.FELT.ALT.COLLIE' },
-    { file: 'chihuahua-oval', width: 675, height: 900, tilt: -2, span: 1, styleKey: 'LANDING.FELT.STYLE.OVAL', altKey: 'LANDING.FELT.ALT.CHIHUAHUA' },
-    { file: 'ginger-frame', width: 389, height: 589, tilt: 2, span: 1, styleKey: 'LANDING.FELT.STYLE.WOOD', altKey: 'LANDING.FELT.ALT.GINGER' },
+    { file: 'persian-frame', width: 800, height: 1000, tilt: -3, span: 2, petKey: 'LANDING.FELT.PET.PERSIAN', altKey: 'LANDING.FELT.ALT.PERSIAN' },
+    { file: 'scottish-frame', width: 341, height: 480, tilt: 2, span: 1, ref: true, petKey: 'LANDING.FELT.PET.SCOTTISH', altKey: 'LANDING.FELT.ALT.SCOTTISH' },
+    { file: 'shepherd-frame', width: 600, height: 900, tilt: -2, span: 1, ref: true, petKey: 'LANDING.FELT.PET.SHEPHERD', altKey: 'LANDING.FELT.ALT.SHEPHERD' },
+    { file: 'pom-frame', width: 800, height: 1000, tilt: 3, span: 2, petKey: 'LANDING.FELT.PET.POM', altKey: 'LANDING.FELT.ALT.POM' },
+    { file: 'ginger-frame', width: 389, height: 589, tilt: -2, span: 1, ref: true, petKey: 'LANDING.FELT.PET.GINGER', altKey: 'LANDING.FELT.ALT.GINGER' },
+    { file: 'silver-cat-frame', width: 800, height: 1000, tilt: 2, span: 1, petKey: 'LANDING.FELT.PET.SILVER_CAT', altKey: 'LANDING.FELT.ALT.SILVER_CAT' },
   ];
 
   readonly processSteps: ProcessStep[] = [
-    { number: '1', file: 'doodle-hoop', width: 600, height: 900, nameKey: 'LANDING.FELT.STEP.1.NAME', textKey: 'LANDING.FELT.STEP.1.TEXT', altKey: 'LANDING.FELT.ALT.DOODLE' },
-    { number: '2', file: 'hoop-set', width: 675, height: 900, nameKey: 'LANDING.FELT.STEP.2.NAME', textKey: 'LANDING.FELT.STEP.2.TEXT', altKey: 'LANDING.FELT.ALT.HOOPS' },
-    { number: '3', file: 'needle-work', width: 676, height: 900, nameKey: 'LANDING.FELT.STEP.3.NAME', textKey: 'LANDING.FELT.STEP.3.TEXT', altKey: 'LANDING.FELT.ALT.NEEDLE' },
-    { number: '4', file: 'collie-panel', width: 736, height: 789, nameKey: 'LANDING.FELT.STEP.4.NAME', textKey: 'LANDING.FELT.STEP.4.TEXT', altKey: 'LANDING.FELT.ALT.COLLIE' },
-    { number: '5', file: 'scottish-stand', width: 342, height: 479, nameKey: 'LANDING.FELT.STEP.5.NAME', textKey: 'LANDING.FELT.STEP.5.TEXT', altKey: 'LANDING.FELT.ALT.STAND' },
+    { number: '1', file: 'ginger-frame', width: 389, height: 589, ref: true, nameKey: 'LANDING.FELT.STEP.1.NAME', textKey: 'LANDING.FELT.STEP.1.TEXT', altKey: 'LANDING.FELT.ALT.GINGER' },
+    { number: '2', file: 'silver-cat-frame', width: 800, height: 1000, nameKey: 'LANDING.FELT.STEP.2.NAME', textKey: 'LANDING.FELT.STEP.2.TEXT', altKey: 'LANDING.FELT.ALT.SILVER_CAT' },
+    { number: '3', file: 'needle-work', width: 676, height: 900, ref: true, nameKey: 'LANDING.FELT.STEP.3.NAME', textKey: 'LANDING.FELT.STEP.3.TEXT', altKey: 'LANDING.FELT.ALT.NEEDLE' },
+    { number: '4', file: 'pom-frame', width: 800, height: 1000, nameKey: 'LANDING.FELT.STEP.4.NAME', textKey: 'LANDING.FELT.STEP.4.TEXT', altKey: 'LANDING.FELT.ALT.POM' },
+    { number: '5', file: 'scottish-stand', width: 342, height: 479, ref: true, nameKey: 'LANDING.FELT.STEP.5.NAME', textKey: 'LANDING.FELT.STEP.5.TEXT', altKey: 'LANDING.FELT.ALT.STAND' },
   ];
 
-  readonly frameStyles: FrameStyle[] = [
-    { file: 'shepherd-frame', width: 600, height: 900, nameKey: 'LANDING.FELT.STYLE.WOOD', textKey: 'LANDING.FELT.STYLE_TEXT.WOOD', altKey: 'LANDING.FELT.ALT.SHEPHERD' },
-    { file: 'bulldog-oval', width: 600, height: 900, nameKey: 'LANDING.FELT.STYLE.OVAL', textKey: 'LANDING.FELT.STYLE_TEXT.OVAL', altKey: 'LANDING.FELT.ALT.BULLDOG' },
-    { file: 'hoop-set', width: 675, height: 900, nameKey: 'LANDING.FELT.STYLE.HOOPS', textKey: 'LANDING.FELT.STYLE_TEXT.HOOPS', altKey: 'LANDING.FELT.ALT.HOOPS' },
-    { file: 'calico-frame', width: 342, height: 479, nameKey: 'LANDING.FELT.STYLE.BLACK', textKey: 'LANDING.FELT.STYLE_TEXT.BLACK', altKey: 'LANDING.FELT.ALT.CALICO' },
+  /** Ba co khung go noi 3D, theo danh muc san pham PT-03. */
+  readonly frameSizes: FrameSize[] = [
+    { file: 'pom-frame', width: 800, height: 1000, nameKey: 'LANDING.FELT.SIZE.S.NAME', textKey: 'LANDING.FELT.SIZE.S.TEXT', altKey: 'LANDING.FELT.ALT.POM' },
+    { file: 'persian-frame', width: 800, height: 1000, nameKey: 'LANDING.FELT.SIZE.M.NAME', textKey: 'LANDING.FELT.SIZE.M.TEXT', altKey: 'LANDING.FELT.ALT.PERSIAN' },
+    { file: 'silver-cat-frame', width: 800, height: 1000, nameKey: 'LANDING.FELT.SIZE.L.NAME', textKey: 'LANDING.FELT.SIZE.L.TEXT', altKey: 'LANDING.FELT.ALT.SILVER_CAT' },
   ];
 
 

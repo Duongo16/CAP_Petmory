@@ -13,8 +13,8 @@ import { TranslatePipe } from '@ngx-translate/core';
 export class FinishedShowcase implements OnDestroy {
   private readonly hostRef = inject<ElementRef<HTMLElement>>(ElementRef);
 
-  /** Anh thanh pham (nen da tach, can thang) */
-  readonly imageSrc = input<string>('/img/4landing/border-collie-isolated.png');
+  /** Anh chup that tac pham da dong khung go noi 3D (khung nam san trong anh, ti le 4:5). */
+  readonly imageSrc = input<string>('/img/landing/felt/pom-frame.webp');
 
   /** Doi gia tri moi lan vao buoc nay de phat lai man ra mat */
   readonly revealTrigger = input<number>(0);

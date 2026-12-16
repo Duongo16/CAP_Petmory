@@ -17,7 +17,7 @@
         @if (step() === 'SHOWCASE') {
           <pm-finished-showcase
             class="stage-viewer stage-showcase-view"
-            imageSrc="/img/4landing/border-collie-isolated.png"
+            [imageSrc]="showcasePhotos[showcasePhoto()].src"
             [revealTrigger]="showcaseRevealTrigger()"
             [petName]="engraving().engravedName ?? ''"
             [memorialDate]="engraving().memorialDate ?? null"
@@ -386,14 +386,19 @@
             }
 
             @case ('SHOWCASE') {
-              <!-- The thong tin tac pham thanh pham thuc te -->
+              <!-- Anh thanh pham that cua xuong: bam de doi anh dang treo tren san khau -->
               <div class="showcase-single-card">
-                <div class="single-card-thumb">
-                  <img src="/img/4landing/border-collie-isolated.png" alt="Thành phẩm len chọc thực tế" />
-                </div>
                 <div class="single-card-body">
-                  <span class="single-card-tag">✨ Kỷ vật thủ công độc bản</span>
-                  <h4 class="single-card-name">Tranh dạ len chọc Border Collie 3D</h4>
+                  <span class="single-card-tag">{{ 'STUDIO.SHOWCASE.REAL_TAG' | translate }}</span>
+                  <h4 class="single-card-name">{{ showcasePhotos[showcasePhoto()].nameKey | translate }}</h4>
+                </div>
+                <div class="showcase-thumbs" role="radiogroup" [attr.aria-label]="'STUDIO.SHOWCASE.GALLERY_TITLE' | translate">
+                  @for (one of showcasePhotos; track one.src; let i = $index) {
+                    <button type="button" role="radio" class="single-card-thumb" [class.on]="showcasePhoto() === i"
+                      [attr.aria-checked]="showcasePhoto() === i" (click)="pickShowcasePhoto(i)">
+                      <img [src]="one.src" [alt]="one.nameKey | translate" />
+                    </button>
+                  }
                 </div>
               </div>
 

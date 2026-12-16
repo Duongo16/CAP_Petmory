@@ -613,7 +613,7 @@
       "STAND": "Portrait details",
       "DETAILS": "Portrait details",
       "PHOTOS": "Your pet’s photos",
-      "SHOWCASE": "Reference finished piece"
+      "SHOWCASE": "Real finished piece"
     },
     "SUGGEST_LINK": "Not sure? Send a photo for a suggestion",
     "TAG_PLACEHOLDER": "Pet name",
@@ -715,15 +715,15 @@
       "FIX": "Fix it"
     },
     "SHOWCASE": {
-      "DISCLAIMER": "A reference photo showing the style of a finished piece, not a Petmory product",
+      "DISCLAIMER": "A real photo of a Petmory piece. Your pet's portrait is made from your photos and your design.",
       "SHAPE_LABEL": "Crop Shape",
       "SHAPE_SQUARE": "Square Cut",
       "SHAPE_ROUND": "Round Cut",
       "SHAPE_RECT": "Rectangle",
       "EYEBROW": "MASTERPIECE COMPLETE",
-      "TITLE": "What a finished piece looks like",
+      "TITLE": "See a real finished piece",
       "SUB": "Each needle-felted keepsake is one-of-a-kind, handcrafted wool fiber by fiber by Petmory artisans to capture your pet's spirit and soulful eyes.",
-      "GALLERY_TITLE": "Reference gallery",
+      "GALLERY_TITLE": "Finished pieces from the workshop",
       "GALLERY_HINT": "Click any finished piece to inspect it in the interactive 3D viewer",
       "FLIP_FRONT": "View Front",
       "FLIP_BACK": "View Back",
@@ -736,24 +736,30 @@
       "CRAFT_WOOL_DESC": "Soft Merino fibre that takes colour warmly and holds its shape.",
       "CRAFT_NEEDLE_TITLE": "Layered 3D Needle Felting",
       "CRAFT_NEEDLE_DESC": "Soulful eyes, nose texture, and realistic fur depth sculpted by hand.",
-      "CRAFT_HOOP_TITLE": "Natural Wooden Hoop",
-      "CRAFT_HOOP_DESC": "Artisan hoop with vintage brass tension hardware.",
+      "CRAFT_HOOP_TITLE": "Raised 3D wooden frame",
+      "CRAFT_HOOP_DESC": "Your pet rises out of the wooden frame, on a wall or on a shelf.",
       "CRAFT_BACK_TITLE": "Hand-Stitched Backing & Plaque",
       "CRAFT_BACK_DESC": "Clean gathered calico backing with engraved pet memorial name & date.",
       "REVEAL_AGAIN": "Reveal Illumination",
       "COMPLETED_BADGE": "Your pet's keepsake is ready!",
       "BACK_STAMP": "PETMORY ARTISAN • HANDMADE WITH LOVE",
       "BACK_LABEL": "HANDCRAFTED KEEPSAKE",
-      "ORIGINAL_PHOTO": "Reference photo",
+      "ORIGINAL_PHOTO": "Photo taken in the workshop",
       "BORN_TITLE": "A new keepsake is born",
       "STEP_FELT": "Needle felting",
       "STEP_FRAME": "Framing",
       "SKIP": "Skip",
-      "ART_ALT": "Finished needle-felted portrait in a wooden frame",
+      "ART_ALT": "Finished needle-felted portrait rising out of a wooden frame",
       "PLAQUE_FALLBACK": "One of a kind",
       "REPLAY": "Watch the unveiling again",
-      "CRAFT_FRAME_TITLE": "Mitred oak frame",
-      "CRAFT_FRAME_DESC": "Four oak rails joined at 45°, linen-lined, with wire and hooks ready to hang."
+      "CRAFT_FRAME_TITLE": "Raised 3D wooden frame",
+      "CRAFT_FRAME_DESC": "Your pet rises out of the wooden frame, with a hook to hang it or set it on a shelf.",
+      "REAL_TAG": "Real photo from the Petmory workshop",
+      "PHOTO": {
+        "POM": "Pomeranian, light oak frame",
+        "PERSIAN": "Persian cat, walnut frame",
+        "SILVER_CAT": "Silver British cat, teal and gold frame"
+      }
     }
   },
   "AR": {
@@ -2505,14 +2511,14 @@
       "SKIP": "Skip"
     },
     "FELT": {
-      "COVER_EYEBROW": "Framed needle-felted portraits",
+      "COVER_EYEBROW": "Needle-felted portraits in a raised 3D wooden frame",
       "TITLE": "Your pet, the star of your wall",
       "SUB": "From a single photo, an artisan needles wool fibre by fibre into a raised portrait of your pet, framed and ready to hang or stand.",
       "CTA": "Shop felt portraits",
       "CTA_WALL": "See the gallery wall",
       "MARQUEE": {
         "1": "Hand-needled fibre by fibre",
-        "2": "Framed and ready to hang",
+        "2": "Raised 3D wooden frame",
         "3": "Made from your own photo",
         "4": "Soft fur, shining eyes",
         "5": "A gift nobody else has"
@@ -2528,8 +2534,8 @@
           "TEXT": "Pick a few clear, well-lit photos. The artisan studies every patch of fur, eye colour and floppy ear."
         },
         "2": {
-          "NAME": "Pick a frame",
-          "TEXT": "A raised wooden frame, a bowed embroidery hoop or a set of mini hoops — choose what suits your home."
+          "NAME": "Pick a frame size",
+          "TEXT": "The raised 3D wooden frame comes in three sizes: 15, 20 and 25 cm. Your pet stands out from the frame; pick the size that suits your home."
         },
         "3": {
           "NAME": "Needle every fibre",
@@ -2544,37 +2550,44 @@
           "TEXT": "Once you approve, the portrait is framed, packed with care and delivered to your door, ready for the wall or a shelf."
         }
       },
-      "STYLES_EYEBROW": "Pick a frame",
-      "STYLES_TITLE": "Which frame suits your pet?",
-      "STYLES_SUB": "Move your cursor over a style to see it from every angle.",
-      "STYLE": {
-        "WOOD": "Raised 3D wooden frame",
-        "OVAL": "Oval hoop with a bow",
-        "HOOPS": "Set of mini hoops",
-        "BLACK": "Minimal black frame",
-        "PANEL": "Flat wool panel"
-      },
-      "STYLE_TEXT": {
-        "WOOD": "Your pet leans out of the frame, perfect for a desk or bookshelf.",
-        "OVAL": "A wooden hoop with a silk bow and your pet's name, lovely on any wall.",
-        "HOOPS": "One hoop per pet, hung as a cluster for homes with several four-legged members.",
-        "BLACK": "A slim black border on light linen, so the fur is the star."
-      },
+      "STYLES_EYEBROW": "Raised 3D wooden frame",
+      "STYLES_TITLE": "Pick a size for your pet",
+      "STYLES_SUB": "One raised 3D wooden frame, three sizes. Hover over each piece to see it from different angles.",
       "ALT": {
-        "BULLDOG": "Needle-felted bulldog portrait in an oval hoop with a bow",
         "SCOTTISH": "Grey Scottish Fold cat in wool leaning out of a wooden frame",
-        "CALICO": "Needle-felted calico cat in a black frame",
-        "COLLIE": "Needle-felted Border Collie portrait on a flat wool panel",
-        "CHIHUAHUA": "Needle-felted chihuahua with its tongue out in a bowed hoop",
         "GINGER": "Ginger cat with a bell in wool inside a wooden frame",
-        "DOODLE": "Needle-felted curly dog portrait beside a photo of the real dog",
-        "HOOPS": "Four mini hoops, each with a needle-felted cat or dog portrait",
         "NEEDLE": "An artisan needling the fur of a wool dog portrait",
         "STAND": "Framed wool portrait of a Scottish Fold cat on a wooden stand",
-        "SHEPHERD": "Needle-felted German Shepherd leaning out of a name-carved wooden frame"
+        "SHEPHERD": "Needle-felted German Shepherd leaning out of a name-carved wooden frame",
+        "PERSIAN": "Grey and cream Persian cat in needle-felted wool, rising out of a brown wooden frame",
+        "POM": "Smiling golden Pomeranian in needle-felted wool, rising out of a light wooden frame",
+        "SILVER_CAT": "Green-eyed silver British cat in needle-felted wool, rising out of a teal and gold wooden frame"
       },
-      "CREDIT": "Reference photos: works by @thevo.sculptor, Kim Karanikolaou and other needle-felting artists, not Petmory products.",
-      "REF_TAG": "Reference photo"
+      "CREDIT": "Photos labelled “Reference photo” are works by @thevo.sculptor and other needle-felting artists, not Petmory products. All other photos were taken in the Petmory workshop.",
+      "REF_TAG": "Reference photo",
+      "SIZE": {
+        "S": {
+          "NAME": "Small · 15 × 15 cm frame",
+          "TEXT": "A close-up of one pet, focused on the face and the eyes."
+        },
+        "M": {
+          "NAME": "Medium · 20 × 20 cm frame",
+          "TEXT": "Half-body portrait of one pet, showing the coat and the pose."
+        },
+        "L": {
+          "NAME": "Large · 25 × 25 cm frame",
+          "TEXT": "One or two pets with the most detail, hung on the wall like a real painting."
+        }
+      },
+      "PET": {
+        "PERSIAN": "Persian cat",
+        "SCOTTISH": "Scottish Fold",
+        "SHEPHERD": "German Shepherd",
+        "POM": "Pomeranian",
+        "GINGER": "Ginger British cat",
+        "SILVER_CAT": "Silver British cat"
+      },
+      "REAL_TAG": "Real photo from the Petmory workshop"
     },
     "FX": {
       "DIARY_DATE": "SUNDAY · 05.12",

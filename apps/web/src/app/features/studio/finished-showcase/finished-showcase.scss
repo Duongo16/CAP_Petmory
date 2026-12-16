@@ -382,6 +382,26 @@
   }
 }
 
+// ---------- Anh chup that ----------
+// Anh thanh pham la anh chup that, khung go noi 3D da nam san trong anh. Vi vay khong ve them
+// thanh go, lot vai, kinh hay lop kim tuyen: chi giu anh sang, bong do, lap lanh va bang dong.
+.stage {
+  --fw: 0px;
+}
+
+.rail,
+.foil,
+.glass,
+.frame::after,
+.mat::before {
+  display: none;
+}
+
+.art-window {
+  aspect-ratio: 4 / 5;
+  border-radius: 6px;
+}
+
 // ---------- Bang dong khac ten ----------
 
 .plaque {
