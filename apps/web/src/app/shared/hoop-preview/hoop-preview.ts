@@ -7,8 +7,12 @@ export type FrameShape = 'ROUND' | 'SQUARE' | 'LANDSCAPE' | 'PORTRAIT';
 /** Mau khung. Hai loai go co van, ba loai son tron. */
 export type FrameFinish = 'WALNUT' | 'OAK' | 'WHITE' | 'BLACK' | 'ROSE';
 
-export const FRAME_SHAPES: FrameShape[] = ['ROUND', 'SQUARE', 'LANDSCAPE', 'PORTRAIT'];
-export const FRAME_FINISHES: FrameFinish[] = ['WALNUT', 'OAK', 'WHITE', 'BLACK', 'ROSE'];
+/**
+ * Lua chon dang ban: san pham chi con khung go noi 3D, nen khong con khung tron
+ * va cac mau son. Kieu ROUND va mau son van giu trong kieu du lieu de ve lai ban cu.
+ */
+export const FRAME_SHAPES: FrameShape[] = ['SQUARE', 'LANDSCAPE', 'PORTRAIT'];
+export const FRAME_FINISHES: FrameFinish[] = ['WALNUT', 'OAK'];
 
 /** Loai go thi phu van, loai son thi de tron. */
 const GRAINED: ReadonlySet<FrameFinish> = new Set(['WALNUT', 'OAK']);
@@ -140,7 +144,7 @@ let serial = 0;
 export class HoopPreview {
   /** Anh be nen trong suot (data URL). Rong la dang chuan bi anh. */
   readonly photo = input<string | null>(null);
-  readonly shape = input<FrameShape>('ROUND');
+  readonly shape = input<FrameShape>('SQUARE');
   readonly finish = input<FrameFinish>('WALNUT');
   /** Tat dong chu ben duoi khi khung chi la hinh thu nho, vi du o the chon mau khung. */
   readonly caption = input(true);

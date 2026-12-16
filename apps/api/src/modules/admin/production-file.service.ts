@@ -272,7 +272,7 @@ export class ProductionFileService {
       nameDesign: older?.name ?? null,
       modelCode,
       frame: line.productTypeCode === 'PT-03' ? {
-        shape: taken?.frameShape ?? older?.frameShape ?? 'ROUND',
+        shape: taken?.frameShape ?? older?.frameShape ?? 'SQUARE',
         finish: taken?.frameFinish ?? older?.frameFinish ?? 'WALNUT',
       } : null,
       woolRolls: colours.map(

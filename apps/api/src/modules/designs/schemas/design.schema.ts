@@ -1,3 +1,4 @@
+import { DEFAULT_FRAME_FINISH, DEFAULT_FRAME_SHAPE, LEGACY_FRAME_FINISHES, LEGACY_FRAME_SHAPES } from '../frame-options';
 import { Prop, Schema, SchemaFactory } from '@nestjs/mongoose';
 import { HydratedDocument, Schema as MongooseSchema, Types } from 'mongoose';
 
@@ -200,10 +201,10 @@ export class Design {
   @Prop({ type: [MongooseSchema.Types.ObjectId], ref: 'PetPhoto', default: [] })
   referencePhotoIds!: Types.ObjectId[];
 
-  @Prop({ type: String, enum: ['ROUND', 'SQUARE', 'LANDSCAPE', 'PORTRAIT'], default: 'ROUND' })
+  @Prop({ type: String, enum: LEGACY_FRAME_SHAPES, default: DEFAULT_FRAME_SHAPE })
   frameShape!: string;
 
-  @Prop({ type: String, enum: ['WALNUT', 'OAK', 'WHITE', 'BLACK', 'ROSE'], default: 'WALNUT' })
+  @Prop({ type: String, enum: LEGACY_FRAME_FINISHES, default: DEFAULT_FRAME_FINISH })
   frameFinish!: string;
 
   @Prop({ default: false, index: true })

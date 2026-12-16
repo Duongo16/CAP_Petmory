@@ -1,3 +1,4 @@
+import { offeredFrameFinish, offeredFrameShape } from '../designs/frame-options';
 import {
   BadRequestException,
   ConflictException,
@@ -330,8 +331,9 @@ export class OrdersService {
           ...photos.filter((one) => !one.isHidden && !one.isRestored).map((one) => one._id),
           ...referencePhotoIds.map((id) => new Types.ObjectId(id)),
         ],
-        frameShape: design.frameShape ?? 'ROUND',
-        frameFinish: design.frameFinish ?? 'WALNUT',
+        // Ban thiet ke cu con khung tron hay mau son da bo thi chot sang khung go dang ban.
+        frameShape: offeredFrameShape(design.frameShape),
+        frameFinish: offeredFrameFinish(design.frameFinish),
         featureNote: design.featureNote ?? '',
         aiNote: design.aiNote ?? '',
         takenAt: new Date(),

@@ -162,7 +162,7 @@ export class StudioPage implements OnInit {
   readonly showHoop = computed(() => this.hoopAvailable() && this.hoopShown());
   /** Tren man hep khung thu nho o goc; cham vao thi mo to kem bo chon khung. */
   readonly hoopOpen = signal(false);
-  readonly frameShape = signal<FrameShape>(readPreference('frame-shape', FRAME_SHAPES) ?? 'ROUND');
+  readonly frameShape = signal<FrameShape>(readPreference('frame-shape', FRAME_SHAPES) ?? 'SQUARE');
   readonly frameFinish = signal<FrameFinish>(readPreference('frame-finish', FRAME_FINISHES) ?? 'WALNUT');
   readonly frameShapes = FRAME_SHAPES.map((shape) => ({ shape, key: `STUDIO.HOOP.SHAPE.${shape}` }));
   readonly frameFinishes = FRAME_FINISHES.map((finish) => ({

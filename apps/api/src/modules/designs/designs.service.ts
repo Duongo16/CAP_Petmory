@@ -1,3 +1,4 @@
+import { offeredFrameFinish, offeredFrameShape } from './frame-options';
 import { BadRequestException, ConflictException, Injectable, NotFoundException } from '@nestjs/common';
 import { InjectModel } from '@nestjs/mongoose';
 import { Model, Types } from 'mongoose';
@@ -290,8 +291,8 @@ export class DesignsService {
       },
       pet: dto.pet ? new Types.ObjectId(dto.pet) : null,
       referencePhotoIds: (dto.referencePhotoIds ?? []).map((id) => new Types.ObjectId(id)),
-      frameShape: dto.frameShape ?? 'ROUND',
-      frameFinish: dto.frameFinish ?? 'WALNUT',
+      frameShape: offeredFrameShape(dto.frameShape),
+      frameFinish: offeredFrameFinish(dto.frameFinish),
       accessories: dto.accessories ?? [],
       featureNote: dto.featureNote?.trim() ?? '',
       // Chi ghi khi co gui, de sua ban cu khong xoa mat ghi chu AI da co.

@@ -73,7 +73,7 @@ export class DesignSnapshot {
   @Prop({ type: [Types.ObjectId], ref: 'PetPhoto', default: [] })
   petPhoto!: Types.ObjectId[];
 
-  @Prop({ type: String, default: 'ROUND' })
+  @Prop({ type: String, default: 'SQUARE' })
   frameShape!: string;
 
   @Prop({ type: String, default: 'WALNUT' })

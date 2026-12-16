@@ -1,3 +1,4 @@
+import { FRAME_FINISHES, FRAME_SHAPES } from '../frame-options';
 import {
   ArrayMaxSize,
   ArrayUnique,
@@ -155,11 +156,11 @@ export class SaveDesignDto {
   referencePhotoIds?: string[];
 
   @IsOptional()
-  @IsIn(['ROUND', 'SQUARE', 'LANDSCAPE', 'PORTRAIT'])
+  @IsIn([...FRAME_SHAPES])
   frameShape?: string;
 
   @IsOptional()
-  @IsIn(['WALNUT', 'OAK', 'WHITE', 'BLACK', 'ROSE'])
+  @IsIn([...FRAME_FINISHES])
   frameFinish?: string;
 
   /** Ma phu kien gan len mau, moi diem neo mot mon. May chu doc gia va kiem lai. */
